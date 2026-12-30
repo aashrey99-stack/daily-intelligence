@@ -1,0 +1,1529 @@
+{
+ "day": {
+  "date": "2026-12-31",
+  "summary": "A strike that divided allies, a missile deal undone, and eight ideas worth knowing.",
+  "news": [
+   "us-strike-havana",
+   "turkey-s400-exit",
+   "nifty-30-dec",
+   "nvidia-investor"
+  ],
+  "theories": [
+   "theory-iron-law",
+   "theory-asabiyyah",
+   "theory-two-liberties",
+   "theory-lemons",
+   "theory-dissonance",
+   "theory-mandala",
+   "theory-stress-adaptation",
+   "theory-conspicuous-consumption"
+  ],
+  "research": [
+   "strength-longevity",
+   "amygdala-memory-filter"
+  ],
+  "articles": [
+   "aristotle-school-mosaic",
+   "understanding-power",
+   "coffeehouse-insurance"
+  ],
+  "connections": [
+   "connect-mandala-turkey",
+   "connect-vendor-finance"
+  ],
+  "book": "book-prince"
+ },
+ "cards": [
+  {
+   "id": "us-strike-havana",
+   "kind": "news",
+   "label": "Breaking",
+   "cat": "power",
+   "title": "America struck Havana. Its own allies objected.",
+   "short": "Havana strike",
+   "hook": "On 28 December the US hit a naval shipyard in Havana. A day later, Britain and France were among those questioning it at the UN.",
+   "body": [
+    {
+     "t": "p",
+     "x": "President Trump says the target housed a Cuban programme for attack drones and missiles that threatened American security. Cuba denies it, and says it has never been a threat to the United States."
+    },
+    {
+     "t": "p",
+     "x": "At an emergency UN Security Council meeting, the British ambassador said London had not seen evidence that would justify the action. France called it a breach of international law. Russia and China condemned it. Washington’s ambassador defended it strongly."
+    },
+    {
+     "t": "time",
+     "x": [
+      {
+       "when": "Jan 2026",
+       "what": "Trump renews threats against Cuba after the US intervention in Venezuela, then threatens tariffs on countries that send Cuba oil."
+      },
+      {
+       "when": "28 Dec",
+       "what": "The strike is announced. One person is reported injured."
+      },
+      {
+       "when": "29 Dec",
+       "what": "The Security Council holds an emergency meeting."
+      }
+     ]
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Washington",
+       "says": "This was a limited act of self-defence against a growing weapons threat."
+      },
+      {
+       "who": "Havana",
+       "says": "The weapons claim is false and this was aggression against a sovereign state."
+      },
+      {
+       "who": "London and Paris",
+       "says": "Even an ally must show evidence and a legal basis before using force."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "What we don’t know: whether the weapons claim is true. No independent confirmation appeared in the reports used here."
+    }
+   ],
+   "why": "International law allows force in self-defence, but states disagree about how close a threat must be before it counts. Each case like this shifts what other countries feel able to do.",
+   "remember": [
+    "The strike is confirmed. The reason given for it is disputed.",
+    "US allies split from Washington in public, which is unusual.",
+    "The core argument is about how early a country may act in self-defence."
+   ],
+   "sources": [
+    {
+     "title": "Headlines for December 30, 2026",
+     "url": "https://www.democracynow.org/2026/12/30/headlines",
+     "pub": "Democracy Now!",
+     "date": "2026-12-30",
+     "author": ""
+    },
+    {
+     "title": "Trump cites drone threat to justify strike on Havana naval shipyard",
+     "url": "https://political.org/2026/12/30/trump-cites-drone-threat-to-justify-strike-on-havana-naval-shipyard/",
+     "pub": "Political.org",
+     "date": "2026-12-30",
+     "author": ""
+    }
+   ],
+   "read": "excerpts",
+   "day": "2026-12-31",
+   "n": 0,
+   "full": [
+    "The strike didn’t come from nowhere. In January 2026 the US intervened in Venezuela, which had been one of Cuba’s closest friends and an important supplier of its oil. Washington then threatened tariffs on countries that sent oil to Cuba, and pressed for political change in Havana.",
+    "President Trump announced the operation on Monday 28 December. He said it destroyed a military facility and a naval shipyard in the Port of Havana, and that both were tied to a programme of attack drones and missiles. Reports say officials described it as limited, with no more strikes planned. Trump also warned of a far heavier attack if Cuba hit back.",
+    "Cuba’s leaders reject the claim. They held a large rally in Havana, where the crowd was told that the island has never threatened the United States.",
+    "The legal question is about timing. The UN Charter bans the use of force, with an exception for self-defence against an armed attack. Many lawyers accept acting just before an attack that is clearly about to happen. Far fewer accept striking a weapons programme that might be dangerous one day. Supporters of early action reply that waiting can be fatal when drones and missiles give so little warning.",
+    "The allies’ reaction matters because Britain and France normally shield Washington at the Security Council. The US can veto any resolution against it, so the criticism has no legal force. Its weight is political.",
+    "Russia condemned the strike too. One analyst at Geopolitical Futures argues that it is unlikely to do much more than that.",
+    "Three things to watch: whether Washington publishes evidence for the weapons claim, whether Cuba responds, and whether the talks that Pope Leo called for actually begin."
+   ]
+  },
+  {
+   "id": "turkey-s400-exit",
+   "kind": "news",
+   "label": "Report",
+   "cat": "power",
+   "title": "Turkey gives up Russian missiles for a shot at American jets",
+   "short": "Turkey’s missiles",
+   "hook": "Turkey says its Russian S-400 air defences have left the country. It hasn’t said where they went.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Buying those missiles in 2019 cost Turkey dearly. Washington threw it out of the F-35 fighter programme, saying the Russian system could expose the jet’s secrets, and later imposed sanctions."
+    },
+    {
+     "t": "p",
+     "x": "Now Ankara says the missiles are gone. That removes the biggest obstacle, but not the last one: the US Secretary of State must certify to Congress that Turkey no longer has them."
+    },
+    {
+     "t": "time",
+     "x": [
+      {
+       "when": "2019",
+       "what": "Turkey receives the S-400s and is removed from the F-35 programme."
+      },
+      {
+       "when": "2020",
+       "what": "The US imposes sanctions."
+      },
+      {
+       "when": "Mid-Dec 2026",
+       "what": "Erdogan says he discussed the systems with Indonesia. Indonesia denies planning to take them."
+      },
+      {
+       "when": "30 Dec 2026",
+       "what": "Turkey says the systems have left."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Still unclear: the destination, whether Russia approved the transfer, and when any jets might arrive. Six finished F-35s built for Turkey have been sitting in storage in the US."
+    }
+   ],
+   "why": "Turkey has spent years buying from both sides to keep its independence. This shows the limit of that game: some weapons come with an alliance attached.",
+   "remember": [
+    "Weapons deals are also choices about whose side you are on.",
+    "The missiles have left, but the F-35 sale isn’t approved.",
+    "Where the missiles went is the missing fact to watch."
+   ],
+   "sources": [
+    {
+     "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+     "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+     "pub": "Al Jazeera",
+     "date": "2026-12-30",
+     "author": ""
+    },
+    {
+     "title": "Turkey says its Russian S-400s have left the country",
+     "url": "https://www.usnews.com/news/us/articles/2026-12-30/turkey-says-its-russian-s-400s-have-left-the-country-clearing-a-key-hurdle-for-f-35-jets",
+     "pub": "AP via US News",
+     "date": "2026-12-30",
+     "author": ""
+    }
+   ],
+   "read": "summary",
+   "day": "2026-12-31",
+   "n": 1,
+   "links": [
+    "theory-mandala",
+    "connect-mandala-turkey"
+   ],
+   "full": [
+    "To see why a missile system could wreck a jet deal, think about what the F-35 is for. Its great advantage is being hard to detect on radar. The S-400 is built to detect aircraft. American officials feared that operating the two side by side could teach the Russian system how to spot the jet.",
+    "Turkey had its own reasons for buying Russian in 2019. It wanted long-range air defence, was unhappy with the terms on offer for American Patriot missiles, and had been shaken by a failed coup in 2016. Buying from Moscow was also a way of saying that it had other options.",
+    "The bill was heavy. Turkey had been a partner in the F-35 programme and was making parts for the jet. It lost that role, and its pilots left their training. In 2020 Washington added sanctions under a law aimed at buyers of Russian arms.",
+    "What changed? Relations have warmed under President Trump, who gets on well with President Erdogan. In mid-December Trump said Ankara had agreed to get rid of the missiles.",
+    "The destination is the odd part. Erdogan said he had discussed the systems with Indonesia, but Indonesia’s defence ministry denied planning to acquire them. Russia’s approval was reportedly needed for any transfer, and it isn’t clear whether it was given.",
+    "Even if Washington is satisfied, delivery won’t be quick. The six finished aircraft are in storage, and pilots and ground crews would probably need training again.",
+    "Turkey’s defence ministry promised more details on Thursday 31 December. The next real test is whether the US Secretary of State certifies to Congress that the missiles are gone."
+   ]
+  },
+  {
+   "id": "nifty-30-dec",
+   "kind": "news",
+   "label": "Report",
+   "cat": "wealth",
+   "title": "Indian shares fell even though oil got cheaper",
+   "short": "Nifty slips",
+   "hook": "Cheap oil usually helps India. On 30 December crude dropped more than 4%, and the Nifty still lost 0.78%.",
+   "body": [
+    {
+     "t": "p",
+     "x": "The Nifty 50 closed at 25,078.65 after giving up a morning rally. Fourteen of the 16 sector indices tracked in one market report fell, with metals and everyday consumer goods weakest."
+    },
+    {
+     "t": "bars",
+     "title": "Smaller companies fell harder",
+     "unit": "% fall",
+     "x": [
+      {
+       "l": "Smallcap 250",
+       "v": 1.53
+      },
+      {
+       "l": "Midcap 150",
+       "v": 0.89
+      },
+      {
+       "l": "Nifty 50",
+       "v": 0.78
+      },
+      {
+       "l": "Bank Nifty",
+       "v": 0.31
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Why didn’t cheaper oil help? One clue is the currency. The rupee weakened to 93.67 per dollar, and oil is priced in dollars, so part of the saving disappears. Investors were also reacting to company news, such as reports of more late loan repayments at Shriram Finance."
+    },
+    {
+     "t": "p",
+     "x": "The report names no single cause for the fall. Be wary of anyone who offers a neat one for a single day."
+    }
+   ],
+   "why": "Markets rarely move for one reason. Watching oil, the rupee and small-company shares together tells you more than the headline index does.",
+   "remember": [
+    "India imports most of its oil, so both the oil price and the rupee matter.",
+    "When nerves rise, smaller companies usually fall furthest.",
+    "One day’s move is mostly noise."
+   ],
+   "sources": [
+    {
+     "title": "Post-market report, 30 December 2026",
+     "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html",
+     "pub": "Marketcalls",
+     "date": "2026-12-30",
+     "author": ""
+    }
+   ],
+   "read": "summary",
+   "day": "2026-12-31",
+   "n": 2,
+   "full": [
+    "Start with the shape of the day. The Sensex rose by more than 650 points in early trading, then lost it all and more. It closed 635.56 points lower, at 81,546.42. It was the second straight day of losses.",
+    "A reversal like that often means buyers ran out of conviction, but nobody can prove it from the closing numbers. What we can see is how wide the selling was. Metals fell 2.24%, consumer goods 1.81% and financial services 1.46%. Oil and gas was the best performer, and it gained only 0.26%.",
+    "Then there is oil. Brent crude fell 4.24% to $85.58 a barrel after American data showed a large rise in stored crude. For a country that imports most of its oil, that is normally welcome news.",
+    "The rupee worked the other way. According to the market report, the Reserve Bank let state-run refiners buy about 70% of their dollars in the open market. More demand for dollars can push the rupee down, and a weaker rupee makes each imported barrel dearer.",
+    "Single companies made things worse. BSE, the exchange operator, fell 6.30% as traders took profits. Shriram Finance dropped 4.06% after a report of rising late payments on gold and vehicle loans. Tata Consumer lost 3.52% a day after warning about its margins.",
+    "India’s volatility index, often called the fear gauge, rose only 2.19% to 13.39. That suggests unease and not panic.",
+    "The report gave no figures for foreign and domestic institutional buying. Those would help show who was selling, so they are the first thing to look for next."
+   ]
+  },
+  {
+   "id": "nvidia-investor",
+   "kind": "news",
+   "label": "Analysis",
+   "cat": "wealth",
+   "title": "Nvidia is now funding the companies that buy its chips",
+   "short": "Nvidia’s bets",
+   "hook": "The chipmaker joined 139 investment deals in 2026, twice as many as the year before.",
+   "body": [
+    {
+     "t": "bars",
+     "title": "Investment deals Nvidia joined",
+     "unit": "",
+     "x": [
+      {
+       "l": "2024",
+       "v": 54
+      },
+      {
+       "l": "2025",
+       "v": 67
+      },
+      {
+       "l": "2026",
+       "v": 139
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The sums are huge. TechCrunch reports that Nvidia put $30 billion into a single OpenAI funding round in March 2026, and has committed up to $10 billion to Anthropic, the company that makes Claude."
+    },
+    {
+     "t": "p",
+     "x": "The logic is simple. If AI companies grow, they buy more chips. Nvidia says it wants to widen the whole AI ecosystem."
+    },
+    {
+     "t": "p",
+     "x": "The worry is also simple. When a supplier funds its customers, some of its sales are paid for with its own money. TechCrunch uses the word “circular” for one such deal. That isn’t improper in itself, but it makes real demand harder to measure."
+    },
+    {
+     "t": "more",
+     "title": "Go deeper: what the deal count leaves out",
+     "x": [
+      "The figures come from PitchBook and exclude NVentures, Nvidia’s separate venture arm, which made 30 deals of its own in 2025. They count deals, not money, so a small cheque and a giant one look the same."
+     ]
+    }
+   ],
+   "why": "If you invest in or raise money for technology companies, ask where a customer’s money comes from. Growth funded by the seller is weaker evidence than growth funded by users.",
+   "remember": [
+    "Suppliers often fund customers in a boom.",
+    "It can speed up real growth or hide weak demand.",
+    "Follow the cash to its first source."
+   ],
+   "sources": [
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+     "pub": "TechCrunch",
+     "date": "2026-12-29",
+     "author": "Amanda Silberling and Marina Temkin"
+    }
+   ],
+   "read": "summary",
+   "day": "2026-12-31",
+   "n": 3,
+   "links": [
+    "connect-vendor-finance",
+    "theory-lemons"
+   ],
+   "full": [
+    "Nvidia’s route to this position began with a lucky fit. Its chips were designed for video games, which need many small calculations done at once. Training AI needs the same thing. When the AI boom arrived, Nvidia had the best tools and a decade of software around them.",
+    "That produced more cash than a chip company can easily use. Spending it on customers and partners does several jobs at once. It earns a possible return, keeps promising companies close, and helps to make sure that the next generation of AI is built on Nvidia’s hardware.",
+    "The deals take several forms. Some are plain investments. Some are licences: TechCrunch describes an agreement with the chip startup Groq worth about $20 billion as Nvidia’s largest ever. Some are purchases, such as the agreed takeover of Hugging Face for nearly $13 billion.",
+    "Nvidia has also acted as a backstop for data centre financing, according to the article. That deserves attention, because a promise to step in if something goes wrong costs nothing on a good day and a great deal on a bad one.",
+    "Defenders say this is how industries get built. Railways, electricity and mobile networks all needed suppliers willing to take risks alongside their customers.",
+    "Sceptics reply that it makes the whole system move together. If AI spending slows, Nvidia could lose sales and see its investments fall at the same moment.",
+    "The article expects the pace of investment to ease in 2027. The number to watch isn’t Nvidia’s revenue but how much its customers earn from people who actually use AI."
+   ]
+  },
+  {
+   "id": "strength-longevity",
+   "kind": "research",
+   "label": "Study",
+   "cat": "body",
+   "title": "How much lifting is linked to a longer life? About two hours.",
+   "short": "Two hours’ lifting",
+   "hook": "Researchers followed 147,374 people for up to 30 years. The benefit of strength training levelled off sooner than many gym-goers would guess.",
+   "body": [
+    {
+     "t": "p",
+     "x": "People who did 90 to 119 minutes of strength training a week had a 13% lower risk of dying during the study than those who did none. Beyond about 120 minutes, no further benefit showed up."
+    },
+    {
+     "t": "bars",
+     "title": "Lower risk at 90 to 119 minutes a week",
+     "unit": "%",
+     "x": [
+      {
+       "l": "Neurological disease",
+       "v": 27
+      },
+      {
+       "l": "Heart disease",
+       "v": 19
+      },
+      {
+       "l": "Any cause",
+       "v": 13
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The best results came from combining strength work with plenty of cardio. One such group had a 45% lower risk than people who did little of either."
+    },
+    {
+     "t": "p",
+     "x": "A caution: this study watched people rather than assigning them a routine, and they reported their own exercise. People who lift may be healthier in other ways too, so it shows a link and not proof."
+    }
+   ],
+   "why": "It suggests a realistic target. Two or three decent sessions a week, plus cardio, captured most of the benefit seen here. Building muscle or strength as a goal in itself can need more.",
+   "remember": [
+    "About 90 to 120 minutes a week was the sweet spot.",
+    "Strength plus cardio beat either alone in most groups.",
+    "It is a link in the data, not proof of cause."
+   ],
+   "sources": [
+    {
+     "title": "Long-term resistance training with all-cause and cause-specific mortality",
+     "url": "https://bjsm.bmj.com/content/60/12/874",
+     "pub": "British Journal of Sports Medicine",
+     "date": "2026",
+     "author": "Zhang, Lee, Rezende, Ma, Giovannucci"
+    }
+   ],
+   "read": "summary",
+   "day": "2026-12-31",
+   "n": 4,
+   "links": [
+    "theory-stress-adaptation"
+   ],
+   "full": [
+    "The researchers combined three long-running American studies of health workers: 31,540 men and 115,834 women. Every two years or so, people reported how much they exercised. Over as long as three decades, 35,798 of them died. That scale is what makes modest differences visible.",
+    "The pattern wasn’t a straight line. Risk fell as people moved from no strength work to about an hour and a half a week, then flattened. This is common in biology: the step from nothing to something usually does the most.",
+    "Cancer behaved differently. Lower risk of dying from it appeared only at smaller amounts, between 1 and 59 minutes a week. The paper’s summary doesn’t settle why, and it could partly be chance.",
+    "Cardio carried a lot of weight. Among people with very high amounts of aerobic activity, risk was already low, and adding strength training made little further difference to it. For everyone below that level, lifting added something.",
+    "What counts as high? The study measured effort in MET-hours. As a rough guide, brisk walking for an hour is about four, so 30 a week is roughly seven or eight hours of walking, or less time at something harder such as running.",
+    "Remember the limits. These were mostly health workers in one country, they judged their own exercise, and people who feel unwell tend to train less, which can make exercise look more powerful than it is. The researchers adjusted for some of this, but no adjustment is perfect.",
+    "If you have a heart condition or an injury, or haven’t trained in a long time, talk to a doctor before a big change."
+   ]
+  },
+  {
+   "id": "amygdala-memory-filter",
+   "kind": "research",
+   "label": "Study",
+   "cat": "mind",
+   "title": "Your brain may choose what to remember as you see it",
+   "short": "Memory’s filter",
+   "hook": "The amygdala is famous as the brain’s fear centre. New recordings suggest it also helps decide which moments you keep.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Scientists listened to single brain cells in 112 patients who already had electrodes implanted to track epileptic seizures. The patients looked at new pictures, then took a memory test later that day."
+    },
+    {
+     "t": "p",
+     "x": "Some cells had favourites: faces, animals or landscapes. When a picture made its matching cells fire strongly, the person was more likely to remember it later."
+    },
+    {
+     "t": "example",
+     "x": "You walk past hundreds of strangers and forget nearly all of them. The finding hints that a face you do remember may have been tagged within that first moment."
+    },
+    {
+     "t": "p",
+     "x": "The limits matter. The study tested only pictures, and only people with epilepsy. The authors’ suggestion that this could one day help with Alzheimer’s is a hope, not a result."
+    }
+   ],
+   "why": "It supports an old piece of advice: memory begins with attention. What grips you at first sight has a better chance of lasting.",
+   "remember": [
+    "Memory is selective from the first moment.",
+    "The amygdala seems to do more than process fear.",
+    "Treatment ideas are still speculation."
+   ],
+   "sources": [
+    {
+     "title": "Your brain has a hidden filter that helps decide which memories to keep",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+     "pub": "ScienceDaily, from Cedars-Sinai",
+     "date": "2026-12-08",
+     "author": ""
+    },
+    {
+     "title": "Original paper in Nature Neuroscience",
+     "url": "https://doi.org/10.1038/s41593-026-02493-9",
+     "pub": "Nature Neuroscience",
+     "date": "2026",
+     "author": "Xiao and colleagues"
+    }
+   ],
+   "read": "summary",
+   "day": "2026-12-31",
+   "n": 5,
+   "full": [
+    "Most studies of the human brain work from outside the skull. Scanners show which regions are busy, but each dot on the image covers a huge number of cells. Recording from single cells is far more precise, and it is possible only when patients need electrodes for medical reasons.",
+    "That is why the 112 volunteers matter. Doctors had placed the electrodes to find the source of their seizures. While they waited in hospital, they agreed to look at pictures and take memory tests.",
+    "The surprise was how specific the cells were. One might respond mostly to animals, another to faces. When a picture matched a cell’s preference and the response was strong, that picture tended to be remembered. A strong response to something outside the preference didn’t carry the same meaning.",
+    "The older view gave the amygdala a narrower role: it adds emotional weight, which is why you remember a car accident better than a car park. The new work suggests that it also helps to select quite ordinary images.",
+    "The team saw the effect in two separate sets of data, which makes a fluke less likely.",
+    "What we don’t know is what sets those preferences, or whether they change with experience. Does a birdwatcher grow more bird cells? This study can’t say. It also didn’t test sounds, smells or memories that last for years.",
+    "The practical message is modest. If you want to remember something, make it stand out when you first meet it. That advice was already well supported, and this study offers one glimpse of the machinery behind it."
+   ]
+  },
+  {
+   "id": "aristotle-school-mosaic",
+   "kind": "history",
+   "label": "History",
+   "cat": "history",
+   "title": "A vast mosaic found at Alexander the Great’s school",
+   "short": "Alexander’s school",
+   "hook": "Archaeologists in northern Greece have uncovered a floor of river pebbles in the place where Aristotle is believed to have taught the teenage Alexander.",
+   "body": [
+    {
+     "t": "p",
+     "x": "The floor covers about 150 square metres and dates to the mid-300s BC. Flowers twist across it, and in each corner stands a nymph who is half woman, half plant."
+    },
+    {
+     "t": "p",
+     "x": "It decorated a banquet hall at Mieza, a school complex set up under Alexander’s father, Philip II. The hall could hold about 24 dining couches."
+    },
+    {
+     "t": "p",
+     "x": "Why put a dining hall in a school? For elite Greeks and Macedonians, the banquet was part of the lesson. Young men learned to argue, listen and hold their wine among people they would one day command."
+    },
+    {
+     "t": "p",
+     "x": "One caution: ancient writers place Aristotle at Mieza, and most scholars accept the site, but no object found there names him."
+    }
+   ],
+   "why": "We tend to picture education as a classroom. Philip was building a ruling class, and he treated conversation as training for power.",
+   "remember": [
+    "Mieza was a school for future rulers, not only for Alexander.",
+    "Banquets taught judgement, debate and self-control.",
+    "The link to Aristotle rests on ancient texts."
+   ],
+   "sources": [
+    {
+     "title": "Colossal 2,400-year-old mosaic found at Alexander the Great’s school",
+     "url": "https://arkeonews.net/colossal-2400-year-old-mosaic-found-at-alexander-the-greats-school-sets-a-classical-era-record/",
+     "pub": "Arkeonews",
+     "date": "2026-12",
+     "author": ""
+    },
+    {
+     "title": "Giant 150 square metre pebble mosaic unearthed at Mieza",
+     "url": "https://www.ancient-origins.net/news-history-archaeology/giant-150-square-meter-pebble-mosaic-unearthed-aristotle-school-mieza-00128605",
+     "pub": "Ancient Origins",
+     "date": "2026-12",
+     "author": ""
+    }
+   ],
+   "read": "excerpts",
+   "day": "2026-12-31",
+   "n": 6,
+   "tags": [
+    "Aristotle"
+   ],
+   "full": [
+    "Alexander was about 13 when his father hired Aristotle, around 343 BC. Philip II had turned Macedonia from a troubled northern kingdom into the strongest power in Greece. He wanted heirs and officers who could command respect in Athens as well as win battles.",
+    "The complex at Mieza lay in green countryside, away from the court. Other sons of leading families studied there too, and ancient tradition counts several of Alexander’s future generals among his companions.",
+    "The mosaic was made before cut stone tiles became the usual method. Craftsmen sorted natural river pebbles by colour and size, then set them one by one. At about 150 square metres, it is reported to be around three times larger than a floor with the same theme at the royal palace in Aigai.",
+    "That link is a clue. Similar designs in the palace and the school suggest that the same royal money, and perhaps the same workshop, stood behind both.",
+    "The hall itself was around 240 square metres. Guests reclined on couches along the walls, leaving the centre open, so the floor was the main thing everyone saw.",
+    "A Greek banquet had rules. Someone decided how strongly the wine was mixed, and guests took turns to speak, sing or argue. Plato set one of his most famous works at such a party.",
+    "The floor appeared at the end of this year’s digging season, so much of the study still lies ahead. The excavators’ full report should say more about its date, its makers and how the room was used."
+   ]
+  },
+  {
+   "id": "theory-iron-law",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "power",
+   "title": "The iron law of oligarchy",
+   "short": "Iron law",
+   "hook": "Even groups created to share power tend to end up run by a few people. Michels thought this was close to unavoidable.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Michels studied Europe’s socialist parties, which were founded to fight elite rule. He found that they had grown elites of their own."
+    },
+    {
+     "t": "p",
+     "x": "His explanation wasn’t that leaders are wicked. Large groups need full-time organisers. Those people gain information, contacts and speaking skills, while ordinary members are busy with their lives. Soon the leaders are hard to replace, and protecting the organisation starts to matter more than its purpose."
+    },
+    {
+     "t": "example",
+     "x": "A housing society elects a committee. Three people learn the accounts and the contractors. Ten years later the same three are still in charge, because nobody else knows how anything works."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Michels",
+       "says": "Organisation itself produces oligarchy."
+      },
+      {
+       "who": "Critics",
+       "says": "It is a tendency and not a law. Term limits, open accounts and rival factions can hold it back."
+      }
+     ]
+    }
+   ],
+   "why": "It teaches you to look past what an organisation says about itself and ask who controls the information.",
+   "remember": [
+    "Power gathers around whoever runs things day to day.",
+    "Good intentions don’t prevent it. Rotation and openness can slow it."
+   ],
+   "sources": [
+    {
+     "title": "Iron law of oligarchy",
+     "url": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 7,
+   "thinker": "Robert Michels",
+   "work": "Political Parties",
+   "year": "1911"
+  },
+  {
+   "id": "theory-asabiyyah",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "history",
+   "title": "Asabiyyah: why dynasties rise and rot",
+   "short": "Asabiyyah",
+   "hook": "A historian writing in 14th-century North Africa argued that hardship builds the unity that wins empires, and comfort dissolves it.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Asabiyyah means group solidarity: the feeling that we stand or fall together. Ibn Khaldun saw it as the real engine of power."
+    },
+    {
+     "t": "p",
+     "x": "Tough groups on the edge of an empire depend on each other, so their bond is strong. They conquer the rich centre. Their children remember the struggle, but their grandchildren know only luxury. Loyalty is replaced by paid soldiers and high taxes, until a hungrier group arrives."
+    },
+    {
+     "t": "example",
+     "x": "Think of a founder’s family business. The first generation shares every risk. The third inherits offices and lawyers, and a small rival with something to prove takes the market."
+    },
+    {
+     "t": "p",
+     "x": "He believed a dynasty’s vigour usually faded within three or four generations. Historians treat that as a pattern he saw around him, not a universal clock."
+    }
+   ],
+   "why": "It offers a test for any successful group: is it still held together by shared effort, or only by shared benefits?",
+   "remember": [
+    "Unity wins power, and comfort weakens unity.",
+    "The seeds of decline are often planted by success."
+   ],
+   "sources": [
+    {
+     "title": "Asabiyyah",
+     "url": "https://en.wikipedia.org/wiki/Asabiyyah",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 8,
+   "thinker": "Ibn Khaldun",
+   "work": "The Muqaddimah",
+   "year": "1377"
+  },
+  {
+   "id": "theory-two-liberties",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "philosophy",
+   "title": "Two ideas of freedom that pull apart",
+   "short": "Two freedoms",
+   "hook": "Nobody is stopping you. But are you in charge of your life? Berlin thought these were two different questions.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Negative liberty is the absence of interference: no one blocks your way. Positive liberty is being your own master, able to direct your life."
+    },
+    {
+     "t": "example",
+     "x": "A man with a gambling habit walks into a casino. No one forces him, so he has negative liberty. If he hates the habit and cannot stop, he lacks the positive kind."
+    },
+    {
+     "t": "p",
+     "x": "Berlin saw a danger in the second idea. If freedom means obeying your “true” self, a government can claim to know that self better than you do, and force you in the name of freeing you."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Berlin",
+       "says": "Keep the two apart, and beware of rulers who offer to make you free."
+      },
+      {
+       "who": "Gerald MacCallum",
+       "says": "There is only one concept. Freedom is always someone being free from something in order to do something."
+      }
+     ]
+    }
+   ],
+   "why": "Arguments about tax, drugs, schooling and speech often stall because each side means a different freedom.",
+   "remember": [
+    "Ask “free from what?” and “free to do what?”",
+    "Coercion often arrives dressed as liberation."
+   ],
+   "sources": [
+    {
+     "title": "Positive and Negative Liberty",
+     "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+     "pub": "Stanford Encyclopedia of Philosophy",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 9,
+   "thinker": "Isaiah Berlin",
+   "work": "Two Concepts of Liberty",
+   "year": "1958"
+  },
+  {
+   "id": "theory-lemons",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "wealth",
+   "title": "The market for lemons",
+   "short": "Lemons",
+   "hook": "If sellers know more than buyers, the good products can vanish and leave only the bad ones.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Akerlof used second-hand cars. The seller knows whether a car is sound or a “lemon”. The buyer doesn’t, so he offers an average price."
+    },
+    {
+     "t": "p",
+     "x": "That price is too low for owners of good cars, who withdraw. Now the average car is worse, so buyers offer less, and more decent sellers leave. The market can shrink until mostly lemons remain."
+    },
+    {
+     "t": "example",
+     "x": "A startup with excellent numbers may refuse to raise money at a gloomy valuation. If the strong ones wait, investors see a weaker pool and become gloomier still."
+    },
+    {
+     "t": "p",
+     "x": "The cure is a believable signal: a warranty, an audit, a reputation, or a seller who keeps some of the risk. Akerlof shared the 2001 Nobel prize in economics for this line of work."
+    }
+   ],
+   "why": "It explains why trust has a cash value, and why guarantees, brands and due diligence exist.",
+   "remember": [
+    "Hidden information can destroy a market.",
+    "A promise that costs the seller something is worth more than words."
+   ],
+   "sources": [
+    {
+     "title": "The Market for “Lemons”",
+     "url": "https://www.jstor.org/stable/1879431",
+     "pub": "Quarterly Journal of Economics",
+     "date": "1970",
+     "author": "George Akerlof"
+    },
+    {
+     "title": "Prize in Economic Sciences 2001",
+     "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+     "pub": "Nobel Prize",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 10,
+   "thinker": "George Akerlof",
+   "work": "The Market for “Lemons”, Quarterly Journal of Economics",
+   "year": "1970"
+  },
+  {
+   "id": "theory-dissonance",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "mind",
+   "title": "Cognitive dissonance",
+   "short": "Dissonance",
+   "hook": "When our actions clash with our beliefs, we often change the belief. It is easier than admitting we were wrong.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Festinger said that holding two conflicting ideas feels uncomfortable, like an itch. We look for the cheapest way to make it stop."
+    },
+    {
+     "t": "p",
+     "x": "In a famous 1959 experiment, students did a very dull task and were paid to tell the next person it was fun. Those paid $20 later admitted it was boring. Those paid only $1 tended to say they had quite enjoyed it. Twenty dollars explained the lie. One dollar didn’t, so they adjusted their opinion."
+    },
+    {
+     "t": "example",
+     "x": "You buy an expensive phone, then notice only the good reviews. The purchase can’t easily be undone, but your view of it can."
+    },
+    {
+     "t": "p",
+     "x": "Later researchers offered other explanations, such as people simply reading their own attitude from their behaviour. The effect of justifying our choices is widely accepted. Its exact cause is still debated."
+    }
+   ],
+   "why": "It helps you notice the moment you stop judging a decision and start defending it.",
+   "remember": [
+    "We rationalise more than we reason.",
+    "A small reward can change a mind more than a big one.",
+    "Ask: would I choose this again today?"
+   ],
+   "sources": [
+    {
+     "title": "Cognitive dissonance",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 11,
+   "thinker": "Leon Festinger",
+   "work": "A Theory of Cognitive Dissonance",
+   "year": "1957"
+  },
+  {
+   "id": "theory-mandala",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "power",
+   "title": "The mandala of kings",
+   "short": "The mandala",
+   "hook": "Your neighbour is your natural rival, and your neighbour’s neighbour is your natural friend.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Kautilya, by tradition the adviser to Chandragupta Maurya, pictured states as rings around a king. The state on your border competes with you for land and security. The one behind it shares your problem, so it is a likely ally."
+    },
+    {
+     "t": "p",
+     "x": "Around this he built a cool-headed toolkit: make peace when you are weaker, fight when you are clearly stronger, and otherwise wait, prepare, seek shelter, or make peace with one power while opposing another."
+    },
+    {
+     "t": "example",
+     "x": "France and Russia had little in common in the 1890s, but Germany lay between them. They became allies."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Kautilya",
+       "says": "Position drives interest, and interest drives friendship."
+      },
+      {
+       "who": "Critics",
+       "says": "Trade, shared values and nuclear weapons can make neighbours into partners. Look at France and Germany now."
+      }
+     ]
+    }
+   ],
+   "why": "It is a quick way to read any map: ask who shares a border, and who shares an enemy.",
+   "remember": [
+    "Alliances follow interests more often than affection.",
+    "Doing nothing can be a strategy.",
+    "Geography is a strong clue, not a destiny."
+   ],
+   "sources": [
+    {
+     "title": "Rajamandala",
+     "url": "https://en.wikipedia.org/wiki/Rajamandala",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 12,
+   "thinker": "Kautilya",
+   "work": "The Arthashastra",
+   "year": "Ancient India, date debated",
+   "links": [
+    "book-prince"
+   ]
+  },
+  {
+   "id": "theory-stress-adaptation",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "body",
+   "title": "Stress, recover, adapt",
+   "short": "Stress curve",
+   "hook": "Stress can build you or break you. A lot depends on what happens after it.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Selye noticed that very different kinds of strain set off a similar pattern in lab rats. First comes alarm. Then resistance, as the body copes. If the strain never lets up, exhaustion follows."
+    },
+    {
+     "t": "p",
+     "x": "Coaches borrowed the idea. A hard session is the alarm. Food and sleep allow the body to rebuild a little stronger. Add load gradually and you progress. Skip recovery and you go backwards."
+    },
+    {
+     "t": "example",
+     "x": "Two people start running. One adds a kilometre every week or two and sleeps well. The other doubles the distance in a fortnight and gets shin pain. Same exercise, different recovery."
+    },
+    {
+     "t": "p",
+     "x": "Modern scientists think Selye’s model is too tidy. Responses vary with the type of stress and the person, so use it as a picture and not a formula."
+    }
+   ],
+   "why": "The same shape shows up in careers and learning: challenge, then rest, then growth.",
+   "remember": [
+    "Growth happens in recovery, not in the strain itself.",
+    "Raise the load slowly.",
+    "Constant stress isn’t toughness."
+   ],
+   "sources": [
+    {
+     "title": "A Syndrome Produced by Diverse Nocuous Agents",
+     "url": "https://doi.org/10.1038/138032a0",
+     "pub": "Nature",
+     "date": "1936",
+     "author": "Hans Selye"
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 13,
+   "thinker": "Hans Selye",
+   "work": "A Syndrome Produced by Diverse Nocuous Agents, Nature",
+   "year": "1936",
+   "links": [
+    "strength-longevity"
+   ]
+  },
+  {
+   "id": "theory-conspicuous-consumption",
+   "kind": "theory",
+   "label": "Theory",
+   "cat": "history",
+   "title": "Conspicuous consumption",
+   "short": "Showing off",
+   "hook": "Sometimes the high price isn’t the drawback of a product. It is the point.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Veblen looked at America’s new rich and saw something economists had missed. Many purchases aren’t about usefulness. They tell other people where you stand."
+    },
+    {
+     "t": "p",
+     "x": "To work as a signal, a purchase has to be visible and a little wasteful, because waste proves you can afford it. Those lower down copy the style, so the top moves on to something new."
+    },
+    {
+     "t": "example",
+     "x": "A plain steel watch and a gold one tell the same time. A big fat wedding and a small one make the same marriage. The difference is a message to the audience."
+    },
+    {
+     "t": "p",
+     "x": "The signal can also flip. When logos become common, the wealthy may turn to quiet luxury that only insiders recognise, which is the same game with a smaller audience."
+    }
+   ],
+   "why": "It helps you separate what you want from what you want to be seen having.",
+   "remember": [
+    "Status goods work because others notice them.",
+    "When everyone has the symbol, the symbol changes."
+   ],
+   "sources": [
+    {
+     "title": "The Theory of the Leisure Class, full text",
+     "url": "https://www.gutenberg.org/ebooks/833",
+     "pub": "Project Gutenberg",
+     "date": "1899",
+     "author": "Thorstein Veblen"
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 14,
+   "thinker": "Thorstein Veblen",
+   "work": "The Theory of the Leisure Class",
+   "year": "1899"
+  },
+  {
+   "id": "connect-mandala-turkey",
+   "kind": "connection",
+   "label": "Connection",
+   "cat": "power",
+   "title": "An ancient Indian playbook explains Turkey’s missile problem",
+   "short": "Two kings",
+   "hook": "Kautilya had a name for making peace with one power while preparing against another. Turkey has been living it.",
+   "body": [
+    {
+     "t": "p",
+     "x": "From 2019, Turkey tried to stand in two camps: a NATO member with Russian air defences. In the Arthashastra this is dvaidhibhava, the dual policy, one of six ways a ruler can deal with rivals."
+    },
+    {
+     "t": "p",
+     "x": "The dual policy suits a middle power that both sides need. Turkey controls the straits into the Black Sea, so both sides do need it."
+    },
+    {
+     "t": "p",
+     "x": "But it lasts only while neither side forces a choice. The F-35 forced one, because America would not let its most sensitive jet sit beside a Russian radar."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Kautilya’s likely reading",
+       "says": "The dual policy earned what it could. Drop it when its price exceeds its gain."
+      },
+      {
+       "who": "A different reading",
+       "says": "Turkey hasn’t chosen a side. It has sold one bargaining chip to buy another."
+      }
+     ]
+    }
+   ],
+   "why": "India faces a version of this too, with long-standing Russian equipment and growing American ties.",
+   "remember": [
+    "Balancing works until someone makes you choose.",
+    "The comparison with Kautilya is Claude’s, not a claim made in the news reports."
+   ],
+   "sources": [
+    {
+     "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+     "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+     "pub": "Al Jazeera",
+     "date": "2026-12-30",
+     "author": ""
+    },
+    {
+     "title": "Rajamandala",
+     "url": "https://en.wikipedia.org/wiki/Rajamandala",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 15,
+   "links": [
+    "turkey-s400-exit",
+    "theory-mandala"
+   ],
+   "tags": [
+    "Kautilya"
+   ]
+  },
+  {
+   "id": "connect-vendor-finance",
+   "kind": "connection",
+   "label": "Connection",
+   "cat": "wealth",
+   "title": "The last time suppliers funded their own customers",
+   "short": "Lucent’s lesson",
+   "hook": "In the late 1990s, telecom equipment makers lent customers the money to buy their equipment. It looked like growth until the customers failed.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Lucent was a star of the internet boom. To win orders from young telecom companies, it helped to finance them. Sales rose, and so did the share price."
+    },
+    {
+     "t": "p",
+     "x": "When the boom ended, many of those customers went bankrupt. Lucent lost the future orders and much of the money it had lent. The fibre in the ground was real and later proved useful. The profits had been less real."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Why today is similar",
+       "says": "A dominant supplier is putting money into companies that buy its product."
+      },
+      {
+       "who": "Why today is different",
+       "says": "Nvidia mostly buys stakes instead of lending, it is highly profitable, and several of its largest customers are rich companies spending their own cash."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The honest position is that nobody knows yet which half matters more."
+    }
+   ],
+   "why": "A technology can change the world while many of its early investors lose money. Both things were true of railways and the internet.",
+   "remember": [
+    "Ask who is funding the demand.",
+    "A real revolution can still have a bubble in it.",
+    "This comparison is Claude’s interpretation."
+   ],
+   "sources": [
+    {
+     "title": "Nvidia’s biggest startup bets since 2023",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+     "pub": "TechCrunch",
+     "date": "2026-12-29",
+     "author": ""
+    },
+    {
+     "title": "Vendor finance",
+     "url": "https://en.wikipedia.org/wiki/Vendor_finance",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 16,
+   "links": [
+    "nvidia-investor"
+   ]
+  },
+  {
+   "id": "understanding-power",
+   "kind": "idea",
+   "label": "Idea",
+   "cat": "power",
+   "title": "What is power? Five answers that disagree",
+   "short": "On power",
+   "hook": "A Florentine diplomat, a Roman emperor and a lab psychologist walk into the same question.",
+   "body": [
+    {
+     "t": "p",
+     "x": "Ask what makes someone powerful and you soon find that thinkers are describing different things."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "who": "Niccolò Machiavelli",
+       "says": "Power is holding a state together. Being loved is pleasant, but love depends on others. Fear depends on you, as long as you avoid being hated."
+      },
+      {
+       "who": "Marcus Aurelius",
+       "says": "The hardest rule is over yourself. An emperor who can’t govern his temper is a slave with a throne."
+      },
+      {
+       "who": "Robert Greene",
+       "says": "Power is a social game of appearances and timing. His evidence is stories, so treat his laws as provocations."
+      },
+      {
+       "who": "French and Raven, 1959",
+       "says": "It has several sources: reward, punishment, position, expertise, and being someone people want to be like."
+      },
+      {
+       "who": "Stanley Milgram, 1960s",
+       "says": "Ordinary people will go alarmingly far when a calm authority tells them to. Later scholars dispute how to read his results."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "They agree that power lives in other people’s minds. A command works only if someone expects it to be obeyed."
+    },
+    {
+     "t": "p",
+     "x": "They part ways on what it is for. Machiavelli wants order, Greene wants advantage, and Marcus wants to stay decent while holding it."
+    },
+    {
+     "t": "example",
+     "x": "A new manager can order overtime because of her position. The senior engineer has no title, but everyone checks with him before a launch. When the two disagree, watch whom the team follows."
+    }
+   ],
+   "why": "Titles are the most visible form of power and often the weakest. Expertise and trust last longer.",
+   "remember": [
+    "Power depends on what others believe.",
+    "Position can be taken from you in a day. Expertise can’t.",
+    "The side-by-side comparison is Claude’s own."
+   ],
+   "sources": [
+    {
+     "title": "The Prince, full text",
+     "url": "https://www.gutenberg.org/ebooks/1232",
+     "pub": "Project Gutenberg",
+     "date": "1532",
+     "author": "Niccolò Machiavelli"
+    },
+    {
+     "title": "Meditations, full text",
+     "url": "https://www.gutenberg.org/ebooks/2680",
+     "pub": "Project Gutenberg",
+     "date": "",
+     "author": "Marcus Aurelius"
+    },
+    {
+     "title": "French and Raven’s bases of power",
+     "url": "https://en.wikipedia.org/wiki/French_and_Raven%27s_bases_of_power",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 17,
+   "links": [
+    "book-prince",
+    "book-meditations",
+    "theory-iron-law"
+   ],
+   "tags": [
+    "Niccolò Machiavelli",
+    "Marcus Aurelius"
+   ]
+  },
+  {
+   "id": "coffeehouse-insurance",
+   "kind": "idea",
+   "label": "Culture",
+   "cat": "history",
+   "title": "The coffee shop that became an insurance giant",
+   "short": "Lloyd’s coffee",
+   "hook": "Lloyd’s of London, one of the world’s great insurance markets, began as a place to buy coffee.",
+   "body": [
+    {
+     "t": "p",
+     "x": "In the 1680s Edward Lloyd ran a coffeehouse near London’s docks. Captains, shipowners and merchants gathered there, so it had something more valuable than coffee: fresh shipping news."
+    },
+    {
+     "t": "p",
+     "x": "A merchant who wanted to insure a voyage would pass round a sheet of paper. Each wealthy customer willing to take part of the risk signed his name under the terms. That is where the word “underwriter” comes from."
+    },
+    {
+     "t": "p",
+     "x": "Coffee mattered for another reason. It was a sociable drink that kept people alert, and for the price of a cup a man could sit for hours with newspapers and strangers. King Charles II tried to ban coffeehouses in 1675, fearing the political talk, and backed down within days."
+    },
+    {
+     "t": "example",
+     "x": "Today’s version might be a founders’ WhatsApp group. The chat looks idle, but the deals follow the information."
+    }
+   ],
+   "why": "New institutions often grow in places where the right people simply keep bumping into each other.",
+   "remember": [
+    "Information gathers where people linger.",
+    "“Underwriter” comes from names signed under a contract.",
+    "Rulers have long been nervous of good conversation."
+   ],
+   "sources": [
+    {
+     "title": "English coffeehouses in the 17th and 18th centuries",
+     "url": "https://en.wikipedia.org/wiki/English_coffeehouses_in_the_17th_and_18th_centuries",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    },
+    {
+     "title": "Lloyd’s Coffee House",
+     "url": "https://en.wikipedia.org/wiki/Lloyd%27s_Coffee_House",
+     "pub": "Wikipedia",
+     "date": "",
+     "author": ""
+    }
+   ],
+   "read": "background",
+   "day": "2026-12-31",
+   "n": 18,
+   "tags": [
+    "Coffee"
+   ]
+  }
+ ],
+ "books": [
+  {
+   "id": "book-prince",
+   "cat": "power",
+   "title": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "year": "written about 1513, published 1532",
+   "thesis": "A ruler who acts as people ought to act, and ignores how they do act, will be ruined. To keep a state safe, a prince must be ready to do things a private person would call wrong.",
+   "ideas": [
+    {
+     "t": "See things as they are",
+     "x": "Earlier writers told rulers to be good. Machiavelli asks what works. He separates the world we wish for from the one we live in, and says a leader who confuses the two puts everyone in danger.",
+     "eg": "A chief executive who builds next year’s budget on hoped-for sales may have to sack people whom a gloomier forecast would have protected."
+    },
+    {
+     "t": "Feared or loved?",
+     "x": "It is best to be both. If you must pick, fear is safer, because people break the bond of affection when it suits them. But he adds a limit that is often forgotten: never become hated. Leave people’s property and families alone.",
+     "eg": "A strict teacher whose rules are fair is respected. One who humiliates students is hated, and loses control the moment authority looks away."
+    },
+    {
+     "t": "Fortune and skill",
+     "x": "Luck governs perhaps half of what we do. He compares it to a river in flood: you can’t stop the water, but you can build banks in the dry season. Skill, which he calls virtù, is preparation and boldness when the moment comes.",
+     "eg": "Companies that held cash before the 2008 crisis could buy rivals cheaply. The crash was fortune, and the cash was virtù."
+    },
+    {
+     "t": "The lion and the fox",
+     "x": "A lion frightens wolves but walks into traps. A fox spots traps but can’t fight wolves. A leader needs both force and cunning, and the sense to know which one the moment calls for.",
+     "eg": "In a negotiation, a strong alternative offer is the lion. Knowing what the other side fears is the fox."
+    },
+    {
+     "t": "Do harm quickly, good slowly",
+     "x": "If painful steps are necessary, take them all at once so that people can recover. Spread benefits out so they are remembered. Cruelty that drags on makes everyone feel permanently unsafe.",
+     "eg": "One clear round of layoffs damages morale less than six small ones."
+    }
+   ],
+   "worldview": "Machiavelli served Florence as a diplomat, watched Italy carved up by foreign armies, then lost his job and was tortured on suspicion of conspiracy. He valued stability because he had seen its absence. His longer Discourses praise republics, so many readers think The Prince shows only half of him.",
+   "passages": [
+    {
+     "x": "It is much safer to be feared than loved, when, of the two, either must be dispensed with.",
+     "ref": "Chapter XVII, translated by W. K. Marriott"
+    }
+   ],
+   "critics": [
+    "Moral critics say it gives tyrants an excuse.",
+    "Some readers, including Rousseau, thought it secretly exposed princes to the public.",
+    "Its picture of selfish human nature underrates trust and cooperation."
+   ],
+   "connects": [
+    "Kautilya’s Arthashastra covers similar ground in far more practical detail.",
+    "Marcus Aurelius offers the opposite starting point: rule yourself first.",
+    "Michels carries the realism over into modern political parties."
+   ],
+   "use": [
+    "Before a hard decision, write down how people will react, not how they should.",
+    "Build your banks while the river is low.",
+    "If the news is bad, deliver it once and completely."
+   ],
+   "read": "background",
+   "sources": [
+    {
+     "title": "The Prince, full text",
+     "url": "https://www.gutenberg.org/ebooks/1232",
+     "pub": "Project Gutenberg",
+     "date": "",
+     "author": "Niccolò Machiavelli"
+    }
+   ]
+  },
+  {
+   "id": "book-wealth-of-nations",
+   "cat": "wealth",
+   "title": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "year": "1776",
+   "thesis": "A country’s wealth is what its people can produce, not the gold in its vaults. Specialised work and open exchange raise that output, even though most people taking part are only looking after themselves.",
+   "ideas": [
+    {
+     "t": "The division of labour",
+     "x": "Smith describes a small pin workshop where ten people each do a few of the steps and make tens of thousands of pins a day. Working alone, each might struggle to make twenty. Splitting work builds skill, saves time and invites better tools.",
+     "eg": "A cloud kitchen with separate people for prep, cooking and packing serves far more orders than ten cooks each making whole meals."
+    },
+    {
+     "t": "Self-interest can serve others",
+     "x": "You don’t get dinner by asking the butcher to be kind. You get it because selling meat helps him too. In a fair exchange, each side gains by offering something the other wants.",
+     "eg": "A driver on a ride app has never met you. He takes you home because the fare is worth his time."
+    },
+    {
+     "t": "The invisible hand",
+     "x": "People chasing their own gain can end up helping society without meaning to. Smith used the phrase only once in this book, about merchants who prefer to invest at home. The sweeping version came from later writers.",
+     "eg": "Rising onion prices lead distant farmers to plant more, and the shortage eases with nobody in charge."
+    },
+    {
+     "t": "Beware of merchants in a room",
+     "x": "Smith was no cheerleader for business. He warned that people in the same trade seldom meet without the talk turning to ways of raising prices, and that laws they propose deserve suspicion.",
+     "eg": "When a big industry asks for strict licensing, check whether the rule protects customers or blocks new rivals."
+    },
+    {
+     "t": "What the state must do",
+     "x": "Markets don’t do everything. Smith gives government three jobs: defence, justice, and public works that no private person would find profitable. He also wanted basic schooling, fearing that repetitive work dulls the mind.",
+     "eg": "Few firms would build a rural road for profit, but thousands of small businesses depend on it."
+    }
+   ],
+   "worldview": "Smith was a professor of moral philosophy. His earlier book, The Theory of Moral Sentiments, is about sympathy and conscience. He saw markets as working inside a society with morals and laws, not in place of one.",
+   "passages": [
+    {
+     "x": "It is not from the benevolence of the butcher, the brewer, or the baker…",
+     "ref": "Book I, chapter II. The sentence continues: that we expect our dinner"
+    }
+   ],
+   "critics": [
+    "Marx argued that the same system lets owners keep most of what workers produce.",
+    "Smith underestimated how large firms would come to dominate markets.",
+    "Pollution and climate damage show costs that market prices can ignore."
+   ],
+   "connects": [
+    "Akerlof’s lemons show when the exchange Smith admired breaks down.",
+    "Marx builds on Smith’s analysis of labour and reaches a different conclusion.",
+    "Veblen shows buyers chasing status instead of usefulness."
+   ],
+   "use": [
+    "Ask what the other side gains before you make an offer.",
+    "Specialise, but watch for work that makes you stop thinking.",
+    "Look at who benefits from a new rule."
+   ],
+   "read": "background",
+   "sources": [
+    {
+     "title": "The Wealth of Nations, full text",
+     "url": "https://www.gutenberg.org/ebooks/3300",
+     "pub": "Project Gutenberg",
+     "date": "",
+     "author": "Adam Smith"
+    }
+   ]
+  },
+  {
+   "id": "book-meditations",
+   "cat": "philosophy",
+   "title": "Meditations",
+   "author": "Marcus Aurelius",
+   "year": "about 170 to 180 AD",
+   "thesis": "You control your judgements and actions, and very little else. A good life comes from using that small space well, whatever happens outside it.",
+   "ideas": [
+    {
+     "t": "Events don’t hurt you by themselves",
+     "x": "Marcus separates what happens from what we say about it. Rain is a fact. “My day is ruined” is an addition. Remove the addition and much of the pain goes too.",
+     "eg": "A client cancels. The fact is one lost meeting. “They’ve lost faith in us” is a guess you added in the car."
+    },
+    {
+     "t": "The obstacle is material",
+     "x": "A fire uses whatever is thrown into it. In the same way, a setback can feed a virtue: a rude colleague gives you a chance to practise patience.",
+     "eg": "An injured runner uses the months off to build the upper-body strength he always neglected."
+    },
+    {
+     "t": "Expect difficult people",
+     "x": "He begins one book by telling himself that today he will meet the ungrateful and the arrogant. They act from confusion about what is good, and they are still his relatives in reason.",
+     "eg": "Before a tense family dinner, remind yourself what usually gets said. It stings less when it comes."
+    },
+    {
+     "t": "Remember how short it is",
+     "x": "Marcus lists dead emperors and their forgotten courts. The aim isn’t gloom. If fame fades and time is limited, then only how you act now deserves your worry.",
+     "eg": "Ask whether today’s argument will matter in five years."
+    },
+    {
+     "t": "You are part of something larger",
+     "x": "We are made for cooperation, like hands or rows of teeth. Doing useful work for others isn’t a sacrifice. It is what a human being is for.",
+     "eg": "On a morning when you’d rather stay in bed, think of who is relying on the work."
+    }
+   ],
+   "worldview": "Marcus ruled Rome through plague and war, and wrote these notes to himself, in Greek, probably on campaign. He was a Stoic: the universe is ordered, reason is our share of it, and character is the only thing that is always good.",
+   "passages": [
+    {
+     "x": "The universe is transformation: life is opinion.",
+     "ref": "Book IV, section 3, translated by George Long"
+    }
+   ],
+   "critics": [
+    "Stoic acceptance can slide into tolerating what should be changed.",
+    "He ruled an empire with slavery and wrote little to question it.",
+    "Some philosophers think it undervalues grief and strong attachment."
+   ],
+   "connects": [
+    "Epictetus, who had been enslaved, was one of his main influences.",
+    "Cognitive behavioural therapy borrows the idea that judgements shape feelings.",
+    "Nietzsche mocked the Stoic wish to live according to nature."
+   ],
+   "use": [
+    "Write the bare facts of a problem in one line, with no adjectives.",
+    "Prepare in the morning, review in the evening.",
+    "Ask of any worry: is this mine to control?"
+   ],
+   "read": "background",
+   "sources": [
+    {
+     "title": "Meditations, full text",
+     "url": "https://www.gutenberg.org/ebooks/2680",
+     "pub": "Project Gutenberg",
+     "date": "",
+     "author": "Marcus Aurelius"
+    }
+   ]
+  },
+  {
+   "id": "book-underground",
+   "cat": "philosophy",
+   "title": "Notes from Underground",
+   "author": "Fyodor Dostoevsky",
+   "year": "1864",
+   "thesis": "People aren’t calculating machines that will behave well once shown their own interests. Sometimes we choose what harms us, simply to prove that the choice is ours.",
+   "ideas": [
+    {
+     "t": "The revolt against reason",
+     "x": "Thinkers of the time hoped science could work out human interests and design a perfect society. The narrator says people would smash it just to feel free. He would rather be wrong by choice than right by formula.",
+     "eg": "A teenager with a sensible curfew breaks it on the one night he had no plans."
+    },
+    {
+     "t": "Thinking too much",
+     "x": "The narrator sees every side of everything, so he can never act. He imagines revenge for years over a small insult. Awareness, with nothing to commit to, becomes a kind of illness.",
+     "eg": "You draft a message eleven times, foresee every reply, and send nothing."
+    },
+    {
+     "t": "Enjoying your own misery",
+     "x": "He admits to taking pleasure in humiliation. Being the most wronged person in the room is a way of feeling special. Dostoevsky noticed this long before modern psychology.",
+     "eg": "Someone turns down every solution a friend offers, because the complaint has become part of who they are."
+    },
+    {
+     "t": "Hurting the one who is kind",
+     "x": "When Liza, a young prostitute, offers him real sympathy, he can’t bear to be seen as weak, and he is cruel to her. The story’s point is that love needs the courage to be vulnerable.",
+     "eg": "A proud man picks a fight with the only colleague who noticed he was struggling."
+    },
+    {
+     "t": "The crystal palace",
+     "x": "The narrator mocks the dream of a flawless society as a place where you can’t even stick your tongue out. A world with every need met may still leave out the need to matter.",
+     "eg": "An app that chooses your music, food and dates is convenient. Some people delete it to feel like themselves again."
+    }
+   ],
+   "worldview": "Dostoevsky was sentenced to death for joining a radical circle, reprieved at the last moment, and sent to a Siberian prison camp. He came home distrusting tidy theories of human nature. The narrator isn’t his mouthpiece. He is a warning about a mind cut off from other people and from faith.",
+   "passages": [
+    {
+     "x": "I am a sick man.... I am a spiteful man.",
+     "ref": "Part I, chapter I, translated by Constance Garnett"
+    }
+   ],
+   "critics": [
+    "The narrator is so extreme that his case may say little about most people.",
+    "It attacks rational reformers without giving their best arguments.",
+    "The censor cut passages about faith, so the solution Dostoevsky had in mind is easy to miss."
+   ],
+   "connects": [
+    "Nietzsche read it with excitement and praised its psychology.",
+    "It foreshadows existentialists such as Camus and Sartre.",
+    "Behavioural economics later measured the irrational choices he described."
+   ],
+   "use": [
+    "When a sensible plan meets fierce resistance, ask whether people had any say in it.",
+    "Notice when you are nursing an insult.",
+    "Act before you have thought of everything."
+   ],
+   "read": "background",
+   "sources": [
+    {
+     "title": "Notes from Underground, full text",
+     "url": "https://www.gutenberg.org/ebooks/600",
+     "pub": "Project Gutenberg",
+     "date": "",
+     "author": "Fyodor Dostoevsky"
+    }
+   ]
+  }
+ ]
+}
