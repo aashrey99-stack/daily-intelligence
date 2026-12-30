@@ -1,4 +1,4 @@
-# Daily intelligence
+# Daneu
 
 A personal reading app for the iPhone Home Screen. Claude adds a new edition each day.
 

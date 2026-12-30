@@ -1,4 +1,4 @@
-const V='di-1',SHELL=['./','index.html','platform.js','manifest.webmanifest','icon-180.png'];
+const V='di-2',SHELL=['./','index.html','platform.js','manifest.webmanifest','icon-180.png','logo.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V&&x.startsWith('di-')).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* newest copy when online, last saved copy when offline */
