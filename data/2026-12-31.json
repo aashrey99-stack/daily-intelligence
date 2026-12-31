@@ -1,8 +1,12 @@
 {
  "day": {
   "date": "2026-12-31",
-  "summary": "A strike that divided allies, a missile deal undone, and eight ideas worth knowing.",
+  "summary": "A fragile truce, a worried central bank, a record El Niño and a lesson from Kant.",
   "news": [
+   "ukraine-new-year-truce",
+   "fed-more-hikes-2027",
+   "india-payment-fraud",
+   "el-nino-peak-2027",
    "us-strike-havana",
    "turkey-s400-exit",
    "nifty-30-dec",
@@ -19,15 +23,18 @@
    "theory-conspicuous-consumption"
   ],
   "research": [
+   "exercise-blood-memory",
    "strength-longevity",
    "amygdala-memory-filter"
   ],
   "articles": [
+   "moche-kneeler-priestess",
    "aristotle-school-mosaic",
    "understanding-power",
    "coffeehouse-insurance"
   ],
   "connections": [
+   "connect-kant-truce",
    "connect-mandala-turkey",
    "connect-vendor-finance"
   ],
@@ -558,13 +565,6 @@
    ]
   },
   {
-   "id": "theory-iron-law",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "power",
-   "title": "The iron law of oligarchy",
-   "short": "Iron law",
-   "hook": "Even groups created to share power tend to end up run by a few people. Michels thought this was close to unavoidable.",
    "body": [
     {
      "t": "p",
@@ -582,45 +582,61 @@
      "t": "views",
      "x": [
       {
-       "who": "Michels",
-       "says": "Organisation itself produces oligarchy."
+       "says": "Organisation itself produces oligarchy.",
+       "who": "Michels"
       },
       {
-       "who": "Critics",
-       "says": "It is a tendency and not a law. Term limits, open accounts and rival factions can hold it back."
+       "says": "It is a tendency and not a law. Term limits, open accounts and rival factions can hold it back.",
+       "who": "Critics"
       }
      ]
     }
    ],
-   "why": "It teaches you to look past what an organisation says about itself and ask who controls the information.",
+   "cat": "power",
+   "day": "2026-12-31",
+   "full": [
+    "Robert Michels was a German-born sociologist who later became Italian. In 1911 he asked an awkward question. If even the groups that fight for equality end up with bosses, is real democracy possible anywhere?",
+    "He chose his test case carefully. Germany’s Social Democratic Party openly believed in rule by its members and had set up ways to protect it. If a small elite could take hold there, he reasoned, it could take hold in almost any large group.",
+    "His argument moves in steps. Thousands of members cannot meet every day to decide everything, so they hand work to a few people. Those few become skilled, and skill makes them hard to replace. They also control the newspaper, the money and the meeting agenda. Michels added a claim about human nature: leaders come to enjoy power, and many followers are glad to be led.",
+    "Online communities make a good modern test. In 2016 two researchers studied about a decade of the rules that Wikipedia’s volunteers wrote for themselves. They found signs of the pattern Michels described, even in a project built to be open to all. An earlier study of one Wikipedia policy had reached a more hopeful answer.",
+    "The best-known counterexample is an American printers’ union, the International Typographical Union. For much of its history it had two rival parties inside it, which competed in elections and kept each other in check. Critics also complain that Michels never said clearly what counts as an oligarchy, or what evidence would prove him wrong. That makes his “law” hard to test.",
+    "There is a dark ending. Michels gave up on democracy and became a supporter of Mussolini’s fascist regime. Many readers draw the opposite lesson from the same facts: if power drifts towards insiders, build in things that push back.",
+    "Today the idea is used to examine parties, unions, charities and clubs. Good questions to ask are who sets the agenda, who sees the accounts, and when a leader last lost a vote."
+   ],
+   "hook": "Even groups created to share power tend to end up run by a few people. Michels thought this was close to unavoidable.",
+   "id": "theory-iron-law",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 7,
+   "read": "background",
    "remember": [
     "Power gathers around whoever runs things day to day.",
     "Good intentions don’t prevent it. Rotation and openness can slow it."
    ],
+   "short": "Iron law",
    "sources": [
     {
-     "title": "Iron law of oligarchy",
-     "url": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy",
-     "pub": "Wikipedia",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Wikipedia",
+     "title": "Iron law of oligarchy",
+     "url": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "International Typographical Union",
+     "url": "https://en.wikipedia.org/wiki/International_Typographical_Union"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 7,
    "thinker": "Robert Michels",
+   "title": "The iron law of oligarchy",
+   "why": "It teaches you to look past what an organisation says about itself and ask who controls the information.",
    "work": "Political Parties",
    "year": "1911"
   },
   {
-   "id": "theory-asabiyyah",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "history",
-   "title": "Asabiyyah: why dynasties rise and rot",
-   "short": "Asabiyyah",
-   "hook": "A historian writing in 14th-century North Africa argued that hardship builds the unity that wins empires, and comfort dissolves it.",
    "body": [
     {
      "t": "p",
@@ -639,35 +655,73 @@
      "x": "He believed a dynasty’s vigour usually faded within three or four generations. Historians treat that as a pattern he saw around him, not a universal clock."
     }
    ],
-   "why": "It offers a test for any successful group: is it still held together by shared effort, or only by shared benefits?",
+   "cat": "history",
+   "day": "2026-12-31",
+   "full": [
+    "Background: Ibn Khaldun was a scholar from the Maghreb, the region of northwest Africa. He wrote the Muqaddimah in 1377 as the opening section of a larger world history. He wanted history to be more than a list of kings and battles. He wanted to find the social causes behind events, and he called this a new science of human society. Asabiyyah, or group feeling, is the centrepiece of that science.",
+    "How the theory works: In his account, a tight-knit group on the margins conquers a settled society and founds a dynasty. Then the dynasty centralises power and the old solidarity weakens. Rulers lean on paid soldiers and officials who have no personal loyalty to them. A new group from the edge eventually repeats the cycle. He tied this to a rough lifespan. Wikipedia quotes him as saying dynasties have a natural life span like people, and that none usually lasts beyond three generations of about 40 years each. Other summaries say four generations, about 120 years, so the exact count depends on how you tell the stages.",
+    "Why he thought it happened: Part of his answer is psychological. People who share danger have to trust each other. Comfort removes the need for that trust. There is also a money side. One summary of the Muqaddimah notes his view that low taxes early on encourage production, while the rising cost of running a dynasty pushes taxes up and chokes the economy. So the decline is partly about feelings and partly about budgets.",
+    "The man himself: Ibn Khaldun lived among the Berber and Arab tribal groups and the dynasties of the medieval Maghreb and al-Andalus. That is the evidence behind his theory. A modern history site says he drew on those societies but offered the result as a general theory of civilisation. This matters for judging the theory, because he was generalising from a particular region and period.",
+    "Arguments in favour: Supporters say the theory explains a pattern that really does recur, and that it is not a crude one. One overview stresses that it is not strictly deterministic, because he allowed that reform, strong leadership and religious renewal could change the outcome. They also point out that he did not romanticise either nomads or city people. Many see him as an early forerunner of sociology and economics.",
+    "Arguments against: Critics say the cycle describes events more than it explains them. One philosophy summary argues that the four-generation dynasty fits the North African cases he knew but fits others badly. It also says the theory cannot explain why some societies broke the pattern. Another criticism is circularity: if a dynasty succeeded we say solidarity was strong, and if it failed we say solidarity had decayed, so the idea is hard to test. Some writers add that it can underplay trade, inflation and resource shortages.",
+    "What is still uncertain: Historians still debate how far the model works outside medieval North Africa, for example for empires such as the Ottomans, which scholars have compared to his cycle. It is also unclear how to measure solidarity in a way that does not rely on hindsight. Modern writers sometimes use the idea to comment on present-day societies. Those are opinions and analogies, not proven findings.",
+    "What to watch for: Treat asabiyyah as a useful question, not a law. When you see a successful group, ask whether it is held together by shared effort or only by shared rewards. Then check whether money problems, leadership or outside pressure explain what happened better than loss of solidarity."
+   ],
+   "hook": "A historian writing in 14th-century North Africa argued that hardship builds the unity that wins empires, and comfort dissolves it.",
+   "id": "theory-asabiyyah",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 8,
+   "read": "background",
    "remember": [
     "Unity wins power, and comfort weakens unity.",
     "The seeds of decline are often planted by success."
    ],
+   "short": "Asabiyyah",
    "sources": [
     {
-     "title": "Asabiyyah",
-     "url": "https://en.wikipedia.org/wiki/Asabiyyah",
-     "pub": "Wikipedia",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Wikipedia",
+     "title": "Asabiyyah",
+     "url": "https://en.wikipedia.org/wiki/Asabiyyah"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Muqaddimah",
+     "url": "https://en.wikipedia.org/wiki/Muqaddimah"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Philosophers' Atlas",
+     "title": "The Muqaddimah",
+     "url": "https://philosophersatlas.com/work/the-muqaddimah/"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Know Your History",
+     "title": "Ibn Khaldun",
+     "url": "https://www.know-your-history.com/articles/ibn-khaldun"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Memo from the Loop (Substack)",
+     "title": "The Cycle of Conquest and Decline: Ibn Khaldun's Insight on Nomads, Civilization, and Asabiyyah",
+     "url": "https://memofromtheloop.substack.com/p/the-cycle-of-conquest-and-decline"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 8,
    "thinker": "Ibn Khaldun",
+   "title": "Asabiyyah: why dynasties rise and rot",
+   "why": "It offers a test for any successful group: is it still held together by shared effort, or only by shared benefits?",
    "work": "The Muqaddimah",
    "year": "1377"
   },
   {
-   "id": "theory-two-liberties",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "philosophy",
-   "title": "Two ideas of freedom that pull apart",
-   "short": "Two freedoms",
-   "hook": "Nobody is stopping you. But are you in charge of your life? Berlin thought these were two different questions.",
    "body": [
     {
      "t": "p",
@@ -685,45 +739,61 @@
      "t": "views",
      "x": [
       {
-       "who": "Berlin",
-       "says": "Keep the two apart, and beware of rulers who offer to make you free."
+       "says": "Keep the two apart, and beware of rulers who offer to make you free.",
+       "who": "Berlin"
       },
       {
-       "who": "Gerald MacCallum",
-       "says": "There is only one concept. Freedom is always someone being free from something in order to do something."
+       "says": "There is only one concept. Freedom is always someone being free from something in order to do something.",
+       "who": "Gerald MacCallum"
       }
      ]
     }
    ],
-   "why": "Arguments about tax, drugs, schooling and speech often stall because each side means a different freedom.",
+   "cat": "philosophy",
+   "day": "2026-12-31",
+   "full": [
+    "Isaiah Berlin was born in Riga in 1909 into a Jewish family. As a child in Petrograd he saw the Russian revolutions of 1917 from his window, and once watched a crowd drag a man away. He said it left him with a lifelong horror of violence. His family moved to Britain in 1921, and he became a famous Oxford thinker.",
+    "In 1958, in the middle of the Cold War, he gave a lecture on a puzzle. Both sides in that conflict said they stood for freedom. How could the same word serve such different systems?",
+    "His answer was that two questions had been mixed up. One asks how much space you have in which nobody interferes. The other asks who is in charge of you. They sound alike, but they can lead to very different politics.",
+    "The dangerous path has several small steps. First, split a person into a wise self and a foolish self. Next, say that real freedom means obeying the wise one. Then claim that a party, church or nation knows what the wise self wants. Now force can be described as a gift.",
+    "Try a phone app that locks you out at midnight. If you set the lock yourself, it may help you to be your own master. If the state sets it for every adult, for their own good, it cuts into the first kind of freedom. The lock is the same, but the person choosing it is different.",
+    "A strong criticism is that Berlin left something out. Philip Pettit imagines a slave with a kind owner who never interferes. Nobody is blocking the slave today, yet we would hardly call that person free, because the owner could step in at any moment. For Pettit, freedom means not living at someone else’s mercy.",
+    "Berlin’s split is still a standard starting point in debates about welfare, health rules and online speech. It works best as a way to find out what people disagree about, not as a way to settle it."
+   ],
+   "hook": "Nobody is stopping you. But are you in charge of your life? Berlin thought these were two different questions.",
+   "id": "theory-two-liberties",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 9,
+   "read": "background",
    "remember": [
     "Ask “free from what?” and “free to do what?”",
     "Coercion often arrives dressed as liberation."
    ],
+   "short": "Two freedoms",
    "sources": [
     {
-     "title": "Positive and Negative Liberty",
-     "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
-     "pub": "Stanford Encyclopedia of Philosophy",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Stanford Encyclopedia of Philosophy",
+     "title": "Positive and Negative Liberty",
+     "url": "https://plato.stanford.edu/entries/liberty-positive-negative/"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Isaiah Berlin",
+     "url": "https://en.wikipedia.org/wiki/Isaiah_Berlin"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 9,
    "thinker": "Isaiah Berlin",
+   "title": "Two ideas of freedom that pull apart",
+   "why": "Arguments about tax, drugs, schooling and speech often stall because each side means a different freedom.",
    "work": "Two Concepts of Liberty",
    "year": "1958"
   },
   {
-   "id": "theory-lemons",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "wealth",
-   "title": "The market for lemons",
-   "short": "Lemons",
-   "hook": "If sellers know more than buyers, the good products can vanish and leave only the bad ones.",
    "body": [
     {
      "t": "p",
@@ -742,42 +812,58 @@
      "x": "The cure is a believable signal: a warranty, an audit, a reputation, or a seller who keeps some of the risk. Akerlof shared the 2001 Nobel prize in economics for this line of work."
     }
    ],
-   "why": "It explains why trust has a cash value, and why guarantees, brands and due diligence exist.",
+   "cat": "wealth",
+   "day": "2026-12-31",
+   "full": [
+    "George Akerlof is an American economist. His 1970 paper is now one of the most cited in economics, but it had a rough start. Two journals turned it down as trivial. Another said it had to be wrong, because if it were right, nothing could ever be traded. The fourth journal published it.",
+    "The problem he tackled was a gap in the textbooks. Simple models assumed that buyers and sellers knew the same things. In real life one side often knows far more. Akerlof wanted to know what that does to a whole market, even when nobody tells a lie.",
+    "The key is a chain reaction. Suppose good cars are worth 10 and bad ones 4, and half are good. A careful buyer offers about 7. Owners of good cars refuse. Buyers then work out that only bad cars are left, so the price drops to 4. Trades that would have pleased both sides never happen.",
+    "Health insurance shows the same trap from the other side, because here the buyer knows more. People who expect to be ill are keener to sign up. The insurer raises its price to cover them, and healthy people leave. The group gets sicker and the price rises again. Akerlof used this to explain why older people struggled to buy cover.",
+    "The best criticism is that real markets often don’t collapse. Studies of used vehicles have given mixed results. Later models show that good and bad sellers can both end up trading when news about quality arrives over time, although the waiting has its own cost.",
+    "So the theory is a warning about what happens when nothing fills the gap. Much of business life is an attempt to fill it: inspections, customer reviews, refund promises and professional licences.",
+    "The idea is used today to study insurance, lending, hiring and online marketplaces. When a deal looks strangely cheap, ask what the seller knows that you don’t."
+   ],
+   "hook": "If sellers know more than buyers, the good products can vanish and leave only the bad ones.",
+   "id": "theory-lemons",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 10,
+   "read": "background",
    "remember": [
     "Hidden information can destroy a market.",
     "A promise that costs the seller something is worth more than words."
    ],
+   "short": "Lemons",
    "sources": [
     {
-     "title": "The Market for “Lemons”",
-     "url": "https://www.jstor.org/stable/1879431",
-     "pub": "Quarterly Journal of Economics",
+     "author": "George Akerlof",
      "date": "1970",
-     "author": "George Akerlof"
+     "pub": "Quarterly Journal of Economics",
+     "title": "The Market for “Lemons”",
+     "url": "https://www.jstor.org/stable/1879431"
     },
     {
-     "title": "Prize in Economic Sciences 2001",
-     "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
-     "pub": "Nobel Prize",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Nobel Prize",
+     "title": "Prize in Economic Sciences 2001",
+     "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "The Market for Lemons",
+     "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 10,
    "thinker": "George Akerlof",
+   "title": "The market for lemons",
+   "why": "It explains why trust has a cash value, and why guarantees, brands and due diligence exist.",
    "work": "The Market for “Lemons”, Quarterly Journal of Economics",
    "year": "1970"
   },
   {
-   "id": "theory-dissonance",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "mind",
-   "title": "Cognitive dissonance",
-   "short": "Dissonance",
-   "hook": "When our actions clash with our beliefs, we often change the belief. It is easier than admitting we were wrong.",
    "body": [
     {
      "t": "p",
@@ -796,36 +882,52 @@
      "x": "Later researchers offered other explanations, such as people simply reading their own attitude from their behaviour. The effect of justifying our choices is widely accepted. Its exact cause is still debated."
     }
    ],
-   "why": "It helps you notice the moment you stop judging a decision and start defending it.",
+   "cat": "mind",
+   "day": "2026-12-31",
+   "full": [
+    "Leon Festinger was an American social psychologist. In the 1950s he and his colleagues followed a small group who believed that a flood was coming and that a spacecraft would rescue them. The date passed and nothing happened. Many members did not drop the belief. They decided the world had been spared, and began trying to win new followers.",
+    "That was the puzzle. We expect people to change their minds when the facts go against them. Why do some hold on even tighter?",
+    "Festinger’s answer starts with discomfort. When two things in your head clash, you want the tension gone, and there are several ways out. You can change what you do, change what you believe, add a new excuse, or ignore the bad news. People tend to take the easiest exit. If you have already quit your job for a belief, changing the belief is the hardest one.",
+    "Smoking is a clear daily example. A smoker knows the risk. Quitting removes the clash but is difficult. It is easier to think of a grandfather who smoked and lived to 90, or to say that stress is worse.",
+    "The strongest recent challenge came in 2024. Researchers in 39 labs across 19 countries tested nearly 4,900 people with a classic method. Students wrote an essay against their own view. Their opinions did shift towards what they had written. But feeling free to choose the essay made no clear difference, although the theory says it should.",
+    "So the everyday pattern looks real, while one of the main explanations for it has become less certain. Some researchers replied that one failed test of one method is not enough to throw out the theory.",
+    "The idea is used in health campaigns, in marketing and in work with people leaving extreme groups. It also suggests a kinder way to argue. Give people a way to change their minds without looking foolish."
+   ],
+   "hook": "When our actions clash with our beliefs, we often change the belief. It is easier than admitting we were wrong.",
+   "id": "theory-dissonance",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 11,
+   "read": "background",
    "remember": [
     "We rationalise more than we reason.",
     "A small reward can change a mind more than a big one.",
     "Ask: would I choose this again today?"
    ],
+   "short": "Dissonance",
    "sources": [
     {
-     "title": "Cognitive dissonance",
-     "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
-     "pub": "Wikipedia",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Wikipedia",
+     "title": "Cognitive dissonance",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Association for Psychological Science",
+     "title": "Multilab Replication Challenges Long-held Theories on Cognitive Dissonance",
+     "url": "https://www.psychologicalscience.org/observer/multilab-replication-cognitive-dissonance"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 11,
    "thinker": "Leon Festinger",
+   "title": "Cognitive dissonance",
+   "why": "It helps you notice the moment you stop judging a decision and start defending it.",
    "work": "A Theory of Cognitive Dissonance",
    "year": "1957"
   },
   {
-   "id": "theory-mandala",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "power",
-   "title": "The mandala of kings",
-   "short": "The mandala",
-   "hook": "Your neighbour is your natural rival, and your neighbour’s neighbour is your natural friend.",
    "body": [
     {
      "t": "p",
@@ -843,49 +945,72 @@
      "t": "views",
      "x": [
       {
-       "who": "Kautilya",
-       "says": "Position drives interest, and interest drives friendship."
+       "says": "Position drives interest, and interest drives friendship.",
+       "who": "Kautilya"
       },
       {
-       "who": "Critics",
-       "says": "Trade, shared values and nuclear weapons can make neighbours into partners. Look at France and Germany now."
+       "says": "Trade, shared values and nuclear weapons can make neighbours into partners. Look at France and Germany now.",
+       "who": "Critics"
       }
      ]
     }
    ],
-   "why": "It is a quick way to read any map: ask who shares a border, and who shares an enemy.",
+   "cat": "power",
+   "day": "2026-12-31",
+   "full": [
+    "The Arthashastra is an ancient Indian handbook on running a state. Tradition says that Kautilya, also called Chanakya, wrote it while helping to build the Mauryan empire. Most modern scholars doubt that. They see several hands at work, and some date the final version to around the third century CE. The text was thought lost until a librarian in Mysore, R. Shamasastry, identified a palm-leaf copy in the early 1900s.",
+    "The book speaks to a ruler with a practical worry. He is surrounded by other kings, there is no higher court to protect him, and any of them may attack. How should he decide whom to trust?",
+    "The first step is to put your own state at the centre and look outward. Then the text adds two special players. The middle king borders both you and your rival, and is stronger than either. The neutral king stands further away and is stronger still. Count each main player’s friend, and the friend’s friend, and you reach twelve kings.",
+    "The next step is to compare strength honestly. The advice changes with the answer, and a treaty can simply be a way to buy time. This is why the book has a hard reputation. Friendship is a tool here, not a feeling.",
+    "You can see a similar shape in business. Two phone makers fight for the same customers. A chip supplier or an app company that fears one of them may quietly help the other. They need not like each other. They only need the same rival.",
+    "The best criticism is that the map is too simple. Neighbours trade, share rivers and sometimes share a faith, and leaders make choices that geography cannot predict. A rule that treats every neighbour as an enemy can also create the hostility it expects.",
+    "Today it is widely taught in India, and diplomats and scholars compare it with Machiavelli and with modern realism, the view that states mainly chase security and power."
+   ],
+   "hook": "Your neighbour is your natural rival, and your neighbour’s neighbour is your natural friend.",
+   "id": "theory-mandala",
+   "kind": "theory",
+   "label": "Theory",
+   "links": [
+    "book-prince"
+   ],
+   "n": 12,
+   "read": "background",
    "remember": [
     "Alliances follow interests more often than affection.",
     "Doing nothing can be a strategy.",
     "Geography is a strong clue, not a destiny."
    ],
+   "short": "The mandala",
    "sources": [
     {
-     "title": "Rajamandala",
-     "url": "https://en.wikipedia.org/wiki/Rajamandala",
-     "pub": "Wikipedia",
+     "author": "",
      "date": "",
-     "author": ""
+     "pub": "Wikipedia",
+     "title": "Rajamandala",
+     "url": "https://en.wikipedia.org/wiki/Rajamandala"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Arthashastra",
+     "url": "https://en.wikipedia.org/wiki/Arthashastra"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "GKToday",
+     "title": "Kautilya’s Concept of Raja Mandala and Shadguna in Foreign Policy",
+     "url": "https://www.gktoday.in/kautilyas-concept-of-raja-mandala-and-shadguna-in-foreign-policy/"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 12,
    "thinker": "Kautilya",
+   "title": "The mandala of kings",
+   "why": "It is a quick way to read any map: ask who shares a border, and who shares an enemy.",
    "work": "The Arthashastra",
-   "year": "Ancient India, date debated",
-   "links": [
-    "book-prince"
-   ]
+   "year": "Ancient India, date debated"
   },
   {
-   "id": "theory-stress-adaptation",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "body",
-   "title": "Stress, recover, adapt",
-   "short": "Stress curve",
-   "hook": "Stress can build you or break you. A lot depends on what happens after it.",
    "body": [
     {
      "t": "p",
@@ -904,39 +1029,69 @@
      "x": "Modern scientists think Selye’s model is too tidy. Responses vary with the type of stress and the person, so use it as a picture and not a formula."
     }
    ],
-   "why": "The same shape shows up in careers and learning: challenge, then rest, then growth.",
+   "cat": "body",
+   "day": "2026-12-31",
+   "full": [
+    "Hans Selye was born in Vienna in 1907 and built his career in Montreal. He was injecting animals with different substances when he noticed something odd. Whatever he injected, the damage looked much the same. Cold and injury produced a similar picture.",
+    "Doctors usually looked for the special signs of each illness. Selye asked the opposite question. Is there a general reaction to being under strain, whatever the cause? He called his answer the general adaptation syndrome, and it helped to make “stress” an everyday word.",
+    "The logic runs like this. A body tries to keep its inner conditions steady. A threat upsets them, so it spends extra effort to cope. For a while the effort works, and from outside all seems well. But coping has a cost. If the threat stays too long, the body can no longer pay it.",
+    "Think of a student before exams. In the first week the pressure sharpens her. For a month she manages on extra effort. By the third month, with little sleep and no days off, she is ill and forgets what she read. The work did not suddenly get harder. The rest never came.",
+    "The sports version is disputed. One 2017 review pointed out that Selye gave animals toxic doses, which is very different from lifting weights, and said the link to training was loose. Other scientists answered that the broad idea of strain followed by adaptation is still useful.",
+    "There is also a lesson about trust. Selye took money from the tobacco industry and spoke in its favour, but never told the public about it. That does not prove his early experiments wrong. It is a reason to ask who pays for advice.",
+    "Selye also separated harmful stress, or distress, from the good kind, which he called eustress. Coaches, doctors and managers still use that split when they ask how much pressure helps and when it starts to hurt."
+   ],
+   "hook": "Stress can build you or break you. A lot depends on what happens after it.",
+   "id": "theory-stress-adaptation",
+   "kind": "theory",
+   "label": "Theory",
+   "links": [
+    "strength-longevity"
+   ],
+   "n": 13,
+   "read": "background",
    "remember": [
     "Growth happens in recovery, not in the strain itself.",
     "Raise the load slowly.",
     "Constant stress isn’t toughness."
    ],
+   "short": "Stress curve",
    "sources": [
     {
-     "title": "A Syndrome Produced by Diverse Nocuous Agents",
-     "url": "https://doi.org/10.1038/138032a0",
-     "pub": "Nature",
+     "author": "Hans Selye",
      "date": "1936",
-     "author": "Hans Selye"
+     "pub": "Nature",
+     "title": "A Syndrome Produced by Diverse Nocuous Agents",
+     "url": "https://doi.org/10.1038/138032a0"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Hans Selye",
+     "url": "https://en.wikipedia.org/wiki/Hans_Selye"
+    },
+    {
+     "author": "",
+     "date": "2017",
+     "pub": "PubMed",
+     "title": "The general adaptation syndrome: Potential misapplications to resistance exercise",
+     "url": "https://www.pubmed.gov/28377133/"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "East Tennessee State University",
+     "title": "The General Adaptation Syndrome: A Foundation for the Concept of Periodization",
+     "url": "https://dc.etsu.edu/etsu-works/4658"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 13,
    "thinker": "Hans Selye",
+   "title": "Stress, recover, adapt",
+   "why": "The same shape shows up in careers and learning: challenge, then rest, then growth.",
    "work": "A Syndrome Produced by Diverse Nocuous Agents, Nature",
-   "year": "1936",
-   "links": [
-    "strength-longevity"
-   ]
+   "year": "1936"
   },
   {
-   "id": "theory-conspicuous-consumption",
-   "kind": "theory",
-   "label": "Theory",
-   "cat": "history",
-   "title": "Conspicuous consumption",
-   "short": "Showing off",
-   "hook": "Sometimes the high price isn’t the drawback of a product. It is the point.",
    "body": [
     {
      "t": "p",
@@ -955,24 +1110,61 @@
      "x": "The signal can also flip. When logos become common, the wealthy may turn to quiet luxury that only insiders recognise, which is the same game with a smaller audience."
     }
    ],
-   "why": "It helps you separate what you want from what you want to be seen having.",
+   "cat": "history",
+   "day": "2026-12-31",
+   "full": [
+    "Thorstein Veblen was born in Wisconsin in 1857, the sixth of twelve children of Norwegian immigrants, and grew up on a farm. After his doctorate he spent about seven years without a proper job. That may be why he could look at rich Americans like a visitor studying a strange tribe.",
+    "His puzzle was simple. If people buy things to be comfortable, they should slow down once they are comfortable. Yet the wealthy kept spending more, often on things that were awkward or useless. Why?",
+    "Veblen’s answer begins with respect. In a small village, people know what you have done. In a big city, strangers can judge only what they see. So wealth has to be put on show. One way is to waste time, by proving you don’t need to work. Another is to waste goods. A rich man could even show off through others, by dressing his servants in fine uniforms.",
+    "Then comes the race. Each group copies the one just above it, so the standard keeps rising. Everyone spends more, but nobody moves up, because rank depends on being ahead of others.",
+    "Modern research gives a twist. A study of American families found that visible spending, on clothes, jewellery and cars, was linked to the income of the group people compared themselves with. Where that group was poorer, people of similar means spent more on things others could see. Showing off may matter most to those who fear being taken for poor.",
+    "The main criticism is that Veblen saw status everywhere. People also buy beautiful things because they enjoy them, or give costly gifts out of love. From outside it is hard to tell these motives apart. The critic H. L. Mencken also mocked his tangled writing.",
+    "Economists still use the idea when they discuss taxes on luxury goods, and marketers use it to set prices. Social media has made the audience much bigger. A useful test is to ask whether you would still want it if nobody could ever know."
+   ],
+   "hook": "Sometimes the high price isn’t the drawback of a product. It is the point.",
+   "id": "theory-conspicuous-consumption",
+   "kind": "theory",
+   "label": "Theory",
+   "n": 14,
+   "read": "background",
    "remember": [
     "Status goods work because others notice them.",
     "When everyone has the symbol, the symbol changes."
    ],
+   "short": "Showing off",
    "sources": [
     {
-     "title": "The Theory of the Leisure Class, full text",
-     "url": "https://www.gutenberg.org/ebooks/833",
-     "pub": "Project Gutenberg",
+     "author": "Thorstein Veblen",
      "date": "1899",
-     "author": "Thorstein Veblen"
+     "pub": "Project Gutenberg",
+     "title": "The Theory of the Leisure Class, full text",
+     "url": "https://www.gutenberg.org/ebooks/833"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Thorstein Veblen",
+     "url": "https://en.wikipedia.org/wiki/Thorstein_Veblen"
+    },
+    {
+     "author": "",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Conspicuous consumption",
+     "url": "https://en.wikipedia.org/wiki/Conspicuous_consumption"
+    },
+    {
+     "author": "Kerwin Kofi Charles, Erik Hurst and Nikolai Roussanov",
+     "date": "2007",
+     "pub": "National Bureau of Economic Research",
+     "title": "Conspicuous Consumption and Race",
+     "url": "https://www.nber.org/papers/w13392"
     }
    ],
-   "read": "background",
-   "day": "2026-12-31",
-   "n": 14,
    "thinker": "Thorstein Veblen",
+   "title": "Conspicuous consumption",
+   "why": "It helps you separate what you want from what you want to be seen having.",
    "work": "The Theory of the Leisure Class",
    "year": "1899"
   },
@@ -1254,6 +1446,597 @@
    "tags": [
     "Coffee"
    ]
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "The pause was set to start just after midnight in Moscow on 31 December. The United States arranged it as the second of three short holiday truces."
+    },
+    {
+     "t": "p",
+     "x": "Russian officials said a Ukrainian strike hit a food shop and police station in Lgov, in the Kursk region. One report put the dead at 10. Another gave at least 15 for attacks on Kursk. President Zelenskyy said Russia fired about 55 missiles and nearly 350 drones at energy, heating and water systems."
+    },
+    {
+     "t": "time",
+     "x": [
+      {
+       "what": "The first truce brings no major attacks, though each side alleges hundreds of violations.",
+       "when": "Christmas"
+      },
+      {
+       "what": "The New Year pause is due to begin.",
+       "when": "31 Dec"
+      },
+      {
+       "what": "A third pause is planned for Orthodox Christmas.",
+       "when": "6 Jan"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Why stop for only two days? The big dispute is untouched. Russia wants Ukraine to leave the parts of Donbas it still holds. Ukraine refuses."
+    }
+   ],
+   "cat": "power",
+   "day": "2026-12-31",
+   "full": [
+    "The timing of the strikes was not a complete surprise. Zelenskyy had warned for days that Russia would attack just before the truce, as it did before the Christmas one. That earlier barrage on Kyiv lasted about 24 hours and damaged the Red Cross headquarters in the city.",
+    "Winter makes the attacks on power stations especially painful. Some Ukrainian homes have gone without electricity for up to 21 hours a day. In Kryvyi Rih, a blackout trapped 223 miners underground. All of them were later rescued.",
+    "Prisoner exchanges are the clearest result of the diplomacy so far. President Trump has said the two sides would swap 700 prisoners each over several days. The 350 returned by each side this week are reported to be part of that larger plan.",
+    "Russia started a phone call between Putin and Trump this week. A Kremlin aide said Putin wants a full settlement, not a brief ceasefire. Trump said he came away believing that Putin wants the war to end. That is his impression, and it can’t be checked from outside.",
+    "Supporters of short truces say they save lives and build habits of contact. Every quiet day also gives negotiators something to point to. Critics say a pause can help an army rest and resupply, and that it can make a stuck negotiation look healthier than it is.",
+    "The hardest question is a group of cities in Donbas known as Ukraine’s fortress belt. Russian forces have not captured them. Moscow wants them handed over anyway. Kyiv says giving them up would reward the invasion and leave the rest of the country easier to attack.",
+    "American envoys Steve Witkoff and Jared Kushner are trying to arrange another round in Abu Dhabi, perhaps in January. The November round ended without a breakthrough.",
+    "What we don’t know is whether the guns actually fell silent, because the reports used here were written before or around the start time. Watch the number of alleged violations, the remaining prisoner swaps and whether a date for talks is announced. The full-scale invasion reaches its fifth anniversary on 24 February."
+   ],
+   "hook": "Russia and Ukraine were due to stop shooting for New Year. In the hours before, both reported deadly attacks.",
+   "id": "ukraine-new-year-truce",
+   "kind": "news",
+   "label": "Report",
+   "links": [
+    "connect-kant-truce"
+   ],
+   "n": 0,
+   "read": "summary",
+   "remember": [
+    "This is a pause, not a peace deal.",
+    "Each side returned 350 prisoners this week.",
+    "New talks may come in January. Land remains the main obstacle."
+   ],
+   "short": "New Year truce",
+   "sources": [
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Al Jazeera",
+     "title": "New Ukraine peace talks possible in January, Kremlin says",
+     "url": "https://aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    },
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "The Standard",
+     "title": "Russia, Ukraine exchange deadly strikes hours before New Year truce",
+     "url": "https://www.thestandard.com.hk/world/article/352723/Russia-Ukraine-exchange-deadly-strikes-hours-before-New-Year-truce"
+    }
+   ],
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Diplomacy"
+   ],
+   "title": "A 48-hour truce begins after a deadly day",
+   "why": "Short truces let families breathe and prisoners go home. They also test whether orders to stop firing are obeyed, which any longer peace would need."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "The Federal Reserve published the minutes of its 8–9 December meeting. Officials had voted unanimously to lift the main interest rate by a quarter point, to between 4% and 4.25%. Nearly all thought more increases would probably be needed."
+    },
+    {
+     "t": "p",
+     "x": "Their worry is inflation. The Fed’s goal is 2%. A key measure that leaves out food and energy was running at 3.4% in November."
+    },
+    {
+     "t": "bars",
+     "title": "US core inflation against the target",
+     "unit": "%",
+     "x": [
+      {
+       "l": "Target",
+       "v": 2
+      },
+      {
+       "l": "November",
+       "v": 3.4
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The surprising part is the cause. Officials mostly blamed a strong economy, especially heavy company spending on AI, more than oil or tariffs. When many firms compete for the same chips, power and builders, prices climb."
+    },
+    {
+     "t": "p",
+     "x": "The S&P 500 fell about 0.8% that day. Doubts about AI spending also weighed on shares."
+    }
+   ],
+   "cat": "wealth",
+   "day": "2026-12-31",
+   "full": [
+    "Central banks have a blunt tool. By raising the rate at which banks lend to each other, they make mortgages, car loans and company borrowing dearer. People and firms spend less, and sellers find it harder to raise prices. The effect takes months, so officials must act on guesses about the future.",
+    "The minutes say progress towards 2% inflation has stalled and that price pressure has spread to more parts of the economy. A couple of officials were ready for bigger increases if that didn’t change.",
+    "The job market sends a mixed message. Employers cut 6,000 jobs in November, yet unemployment stayed near 4%. One reason is that fewer people were looking for work. Officials judged inflation to be the larger danger.",
+    "The case for raising rates is about trust. If people come to expect fast price rises, they demand higher pay and firms charge more, and the habit becomes hard to break. Acting early may hurt less than acting late.",
+    "The case for patience is that jobs are already weakening. Higher rates could turn a slowdown into a recession. If AI later makes firms more productive, it could also help to bring prices down. That second point is a hope about the future, not a measured fact.",
+    "There is also a disagreement about talking. Chair Kevin Warsh prefers to say less about what comes next, and has argued for ending the Fed’s regular published forecasts. Some colleagues want to say more, because clear signals help markets to plan.",
+    "For other countries, the effect often arrives through currencies. A stronger dollar makes imports priced in dollars, such as oil, more expensive. It rose on the day of the minutes and reached a 22-month high against the euro.",
+    "The next decision comes on 26–27 January. Before then, watch new figures on prices and jobs. Markets already expect an increase, so a decision to wait might move them more than another rise."
+   ],
+   "hook": "Many investors like to end the year with good news. They got notes from a meeting where officials worried that prices are still rising too fast.",
+   "id": "fed-more-hikes-2027",
+   "kind": "news",
+   "label": "Report",
+   "links": [
+    "nvidia-investor",
+    "nifty-30-dec"
+   ],
+   "n": 1,
+   "read": "summary",
+   "remember": [
+    "Higher rates cool spending, which slows price rises.",
+    "The Fed sees the AI boom as one source of inflation.",
+    "Another increase is expected in late January. It isn’t certain."
+   ],
+   "short": "Fed minutes",
+   "sources": [
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "The Standard",
+     "title": "Fed minutes: officials saw need for more rate hikes",
+     "url": "https://www.thestandard.com.hk/finance/article/352736/"
+    },
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Babypips",
+     "title": "Financial & Forex Market Recap: Dec. 30, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+    }
+   ],
+   "tags": [
+    "Federal Reserve",
+    "Interest rates",
+    "Inflation",
+    "AI"
+   ],
+   "title": "America’s central bank expects to raise rates again",
+   "why": "American rates act like gravity for money. When safe US bonds pay more, investors ask more of everything else, from company shares to loans in countries like India."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "Reserve Bank data show ₹5,022 crore was involved in reported payment frauds from January to November 2026. That is 28% more than in the same months of 2025. The number of cases rose from about 25 lakh to 35 lakh."
+    },
+    {
+     "t": "bars",
+     "title": "Growth from a year earlier",
+     "unit": "%",
+     "x": [
+      {
+       "l": "Fraud cases",
+       "v": 40.6
+      },
+      {
+       "l": "Money involved",
+       "v": 28
+      },
+      {
+       "l": "All payments, by value",
+       "v": 17.1
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The gap between those bars matters. If fraud were rising only because people pay digitally more often, the bars would look alike."
+    },
+    {
+     "t": "p",
+     "x": "A rough sum made for this card: the average case was worth about ₹14,300, down from about ₹15,700. That suggests many more small thefts, though an average hides both tiny and huge cases."
+    },
+    {
+     "t": "p",
+     "x": "One caution is that these are reported cases. Some of the rise could come from better reporting, and some of the money may be recovered."
+    }
+   ],
+   "cat": "wealth",
+   "day": "2026-12-31",
+   "full": [
+    "Instant payment is useful because it is fast and hard to reverse. A thief likes it for the same two reasons. Once money lands in one account, it can be passed through several others before the victim has finished explaining the problem.",
+    "Many scams don’t break any computer system. They work on people. A caller pretends to be a bank worker, a delivery firm or the police, creates panic, and pushes the victim to act before thinking. A bank’s software may see only a customer making a normal payment.",
+    "November set a monthly record, at ₹625.5 crore. That doesn’t prove every month will be worse, but it means the year is not ending with a clear improvement.",
+    "The official numbers can look confusing. Finance Ministry figures given to Parliament list only 5,996 cases worth about ₹36 crore for the financial year ending March 2026. The ministry warned that years can’t be compared directly, because reporting rules changed in July 2024. The two sets cover different periods and seem to count different things, so neither should be read as a correction of the other.",
+    "Who should carry the loss? One view is that banks should pay more often, because they have the data and the money to build better alarms. The opposing view is that automatic refunds could make customers careless and invite false claims.",
+    "Indian rules already protect some victims. When a breach at a third party is to blame and the customer reports it within three working days, the customer should owe nothing. Cases where a person was tricked into approving a payment are much harder to settle.",
+    "Speed helps because banks can sometimes freeze money that has not moved on yet.",
+    "The figures here don’t show how much was recovered, or which scams are growing fastest. Watch for those details, and for whether banks begin slowing down unusual payments to new contacts."
+   ],
+   "hook": "Paying by phone in India takes seconds. So does losing the money.",
+   "id": "india-payment-fraud",
+   "kind": "news",
+   "label": "Report",
+   "links": [
+    "theory-lemons"
+   ],
+   "n": 2,
+   "read": "summary",
+   "remember": [
+    "Fraud is outpacing payments in both cases and value.",
+    "Reported amounts are not the same as final losses.",
+    "Report quickly. The cybercrime helpline in India is 1930."
+   ],
+   "short": "Payment fraud",
+   "sources": [
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Legacy IAS",
+     "title": "Current Affairs 30 December 2026",
+     "url": "https://www.legacyias.com/current-affairs-30-december-2026/"
+    },
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Indian Opinion",
+     "title": "RBI, Finance Ministry data show differing payment fraud totals",
+     "url": "https://indianopinion.org/rbi-finance-ministry-data-show-differing-payment-fraud-totals"
+    }
+   ],
+   "tags": [
+    "Reserve Bank of India",
+    "UPI",
+    "Fraud"
+   ],
+   "title": "India’s payment frauds are growing faster than payments",
+   "why": "Digital payments run on trust. If people fear that one wrong tap will empty an account, those with the least savings may be the first to go back to cash."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "El Niño is a natural warming of the tropical Pacific that returns every few years. This one is reported to be the strongest since records began in 1950. The World Meteorological Organization expects it to peak around January, then fade slowly."
+    },
+    {
+     "t": "bars",
+     "title": "Pacific warmth above normal (Niño 3.4 region)",
+     "unit": "°C",
+     "x": [
+      {
+       "l": "Nov, measured",
+       "v": 3.2
+      },
+      {
+       "l": "Jan, forecast",
+       "v": 3.7
+      },
+      {
+       "l": "Mar, forecast",
+       "v": 2.8
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Why does it matter so far away? Warm water heats the air above it, which shifts winds and rain around the planet."
+    },
+    {
+     "t": "p",
+     "x": "For north India, the think tank CEEW projects a colder, calmer and drier January. Rain could be about 14% lower than in neutral years in Delhi and 51% lower in Bihar. Rain washes dirt from the air and wind carries it away. With less of both, smoke and dust can linger."
+    },
+    {
+     "t": "p",
+     "x": "These are forecasts, and local weather can still surprise."
+    }
+   ],
+   "cat": "body",
+   "day": "2026-12-31",
+   "full": [
+    "In normal years, steady winds push warm surface water towards Asia, and cold water rises near South America. During El Niño those winds weaken. Warm water spreads back east, and the rain clouds follow it. Because the Pacific is so large, the change ripples across the world’s weather.",
+    "Fishermen in Peru noticed the warm current long before scientists explained it. They named it after the Christ child because it tended to appear around Christmas.",
+    "The current event stands out. In November, the sea off the eastern equatorial Pacific was 5.7°C warmer than usual. The same month was the hottest November on record worldwide. The WMO says 2026 is on course to be the warmest year yet, and that 2027 could beat it.",
+    "Two things are happening together. El Niño releases ocean heat for a while. Beneath it, greenhouse gases keep raising the starting point. Scientists still debate how far climate change alters El Niño itself, but a strong one on a warmer planet brings higher temperatures.",
+    "The effects differ by place. Forecasters expect less rain in Southeast Asia and the southwestern Pacific, and more in parts of central and eastern Asia. In southern India, summer-like heat could arrive as early as late February. Low-pressure systems may also bring January rain to southern Tamil Nadu.",
+    "There are two ways to respond to the pollution forecast. Some would focus on emergency limits, such as pausing building work on the worst days. Others argue that these steps come too late, and that cleaner transport, power and farming matter more. The two can work together.",
+    "The next monsoon is the big unknown for India. El Niño has often been linked with weaker monsoon rain, but not every time, and this one may have faded by June.",
+    "The WMO plans to publish its full 2026 temperature figures on 14 January. Seasonal updates after that should show whether the Pacific is cooling as expected."
+   ],
+   "hook": "A patch of warm water in the Pacific could make Delhi’s winter air harder to breathe this January.",
+   "id": "el-nino-peak-2027",
+   "kind": "news",
+   "label": "Analysis",
+   "links": [],
+   "n": 3,
+   "read": "summary",
+   "remember": [
+    "El Niño starts in the ocean and works through the air.",
+    "The peak is near, but effects may last well into 2027.",
+    "Calm, dry weather traps dirty air."
+   ],
+   "short": "El Niño peak",
+   "sources": [
+    {
+     "author": "Jayanta Basu",
+     "date": "2026-12-23",
+     "pub": "Down To Earth",
+     "title": "Exceptional El Niño to peak in January, impacts to persist well into 2027: WMO",
+     "url": "https://www.downtoearth.org.in/climate-change/exceptional-el-niño-to-peak-in-january-impacts-to-persist-well-into-2027-wmo"
+    },
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Legacy IAS",
+     "title": "Current Affairs 30 December 2026",
+     "url": "https://www.legacyias.com/current-affairs-30-december-2026/"
+    }
+   ],
+   "tags": [
+    "El Niño",
+    "Climate",
+    "Air quality",
+    "India"
+   ],
+   "title": "A record El Niño is about to peak",
+   "why": "El Niño doesn’t create pollution. It can change how long pollution stays. The smoke itself comes from sources that people control."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "When muscles work, they release a protein called irisin. Earlier research linked it to memory. The new study, in Nature Aging, asked how it travels."
+    },
+    {
+     "t": "p",
+     "x": "Some irisin rides inside tiny bubbles in the blood called vesicles. Scientists collected these from exercised animals and gave them to mice. Older mice did better on memory tests. In mice bred to develop Alzheimer’s-like problems, four doses prevented memory loss."
+    },
+    {
+     "t": "p",
+     "x": "Then came the key test. When the bubbles were removed, the benefit vanished. Irisin alone didn’t match it either."
+    },
+    {
+     "t": "example",
+     "x": "Think of a letter with no envelope or address. The message exists, but it may never reach the right house. This comparison is ours."
+    },
+    {
+     "t": "p",
+     "x": "People were part of the study too, in a small way. Fourteen young adults did six weeks of hard interval training. Their bubbles carried more irisin, but the number of bubbles stayed the same. Nobody’s memory was measured."
+    }
+   ],
+   "cat": "body",
+   "day": "2026-12-31",
+   "full": [
+    "Doctors have long noticed that active people tend to have better memory in old age. That pattern alone can’t prove that exercise is the cause, because healthier people also find it easier to exercise. Studies like this one look for the machinery that could connect the two.",
+    "The work was led by Fernanda De Felice, with colleagues in Brazil and Canada. It builds on earlier findings by members of the same group that irisin can protect the brain in mice.",
+    "The team tried to break the chain at several points. They used mice that couldn’t make the protein irisin comes from. They separated the bubbles from the rest of the blood. Testing each part in this way gives stronger evidence than simply seeing two things rise together.",
+    "Treated older mice also had more BDNF in the front part of the brain. BDNF is a protein that helps brain cells to grow and connect. In the human trial, people with more irisin in their bubbles tended to have more BDNF in their blood. That is a link, not proof that one caused the other.",
+    "The hopeful reading is that scientists could one day load bubbles with helpful proteins and use them as medicine. The careful reading is that many Alzheimer’s treatments have worked in mice and then failed in people. Mice don’t naturally develop the disease as humans do.",
+    "There are practical questions as well. Researchers would need to know the right dose, how long the effect lasts and whether repeated treatment is safe. The authors themselves say that more work is needed before anyone can claim it is safe and useful for patients.",
+    "The human group was young and very small, so it can’t tell us what happens in a 70-year-old. It also tested only one style of training.",
+    "The next step to watch for is a larger trial in older adults that measures memory directly. Until then, ordinary exercise already has many proven benefits, and it doesn’t need this result to be worth doing."
+   ],
+   "hook": "Your muscles may be posting parcels to your brain. A new study suggests that the packaging matters as much as the contents.",
+   "id": "exercise-blood-memory",
+   "kind": "research",
+   "label": "Study",
+   "links": [
+    "strength-longevity",
+    "amygdala-memory-filter"
+   ],
+   "n": 4,
+   "read": "summary",
+   "remember": [
+    "The memory benefits were seen in mice, not people.",
+    "Exercise changed what the bubbles carried, not how many there were.",
+    "This is no reason to buy an irisin supplement."
+   ],
+   "short": "Exercise and memory",
+   "sources": [
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "ScienceDaily",
+     "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm"
+    },
+    {
+     "author": "Fernanda De Felice and colleagues",
+     "date": "2026-12-04",
+     "pub": "Nature Aging",
+     "title": "Original study",
+     "url": "https://doi.org/10.1038/s43587-026-01261-5"
+    }
+   ],
+   "tags": [
+    "Exercise",
+    "Memory",
+    "Alzheimer’s",
+    "Fernanda De Felice"
+   ],
+   "title": "How exercise may send memory protection through blood",
+   "why": "If the finding holds, it helps to explain why moving your body affects your mind. It could also guide treatments for people too ill or frail to exercise."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "The Moche lived on Peru’s north coast in the first millennium AD. They left no writing that we can read, so their painted pots do much of the talking."
+    },
+    {
+     "t": "p",
+     "x": "Researchers studied 18 vessels showing the same funeral ritual. Most came from a site called San José de Moro. One character, nicknamed the Kneeler, appears in the scene."
+    },
+    {
+     "t": "time",
+     "x": [
+      {
+       "what": "The Kneeler is a male warrior who sits cross-legged, with a crescent and a bird on his headdress.",
+       "when": "Earlier pots"
+      },
+      {
+       "what": "The same role is filled by a priestess in women’s clothing.",
+       "when": "Later pots"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The change fits what archaeologists found underground. Between about AD 650 and 850, most of the richest tombs at the site belonged to powerful women, including priestesses."
+    },
+    {
+     "t": "p",
+     "x": "So the artists may have updated an old story to match who now led the ceremonies. That is an interpretation. No Moche text confirms it."
+    }
+   ],
+   "cat": "history",
+   "day": "2026-12-31",
+   "full": [
+    "The Moche built their society in one of the driest places on Earth. They dug canals to bring river water to their fields, raised huge mud-brick platforms and made some of the finest pottery in the ancient Americas. They lived centuries before the Incas.",
+    "They were probably never one empire with a single ruler. Many scholars now see several related communities that shared gods, art and ceremonies. That makes local differences, like those at San José de Moro, especially interesting.",
+    "The site became famous in the 1990s, when archaeologists uncovered rich graves of women buried with objects seen in Moche paintings. Until then, some experts had thought that the figures in the art were only gods or myths. The graves suggested that real people had played those parts.",
+    "The scene in the new study is known as the Burial Ceremony. Researchers think it shows a dead person becoming an honoured ancestor. In one part, the Kneeler is presented with conch shells. These were precious objects from warmer seas to the north.",
+    "Clothing is the main clue. Moche artists followed strict habits, so a headdress or a dress told viewers who someone was. When those signs change in a role that otherwise stays the same, it is unlikely to be careless painting.",
+    "There are other possible explanations. The later figure could be a different character who took over the position. The artists may also have been following a new style, with little change in real ceremonies. Many old pots were looted, which means that their exact age and origin can be hard to prove.",
+    "The match with the tombs is what makes the argument stronger. Two separate kinds of evidence, paintings and graves, seem to tell a similar story at roughly the same time.",
+    "The study appeared in the journal Latin American Antiquity. More dated pots, especially from other Moche sites, would show whether this happened widely or only in one remarkable place."
+   ],
+   "hook": "On old Peruvian pots, one kneeling figure slowly changes from a man into a woman. The reason may be a real shift in power.",
+   "id": "moche-kneeler-priestess",
+   "kind": "history",
+   "label": "History",
+   "links": [
+    "understanding-power"
+   ],
+   "n": 5,
+   "read": "summary",
+   "remember": [
+    "Art can record a change in power that nobody wrote down.",
+    "Tombs and paintings point the same way here.",
+    "Eighteen pots is a small sample, so the reading may change."
+   ],
+   "short": "Moche priestess",
+   "sources": [
+    {
+     "author": "Jason Urbanus",
+     "date": "2026-12-30",
+     "pub": "Archaeology Magazine",
+     "title": "Why a mysterious figure on Moche pottery shifted from warrior to priestess",
+     "url": "https://archaeology.org/news/2026/12/30/why-a-mysterious-figure-on-moche-pottery-shifted-from-warrior-to-priestess/"
+    },
+    {
+     "author": "",
+     "date": "2026",
+     "pub": "Latin American Antiquity",
+     "title": "Original study",
+     "url": "https://doi.org/10.1017/laq.2026.10214"
+    }
+   ],
+   "tags": [
+    "Moche",
+    "Peru",
+    "Women in power",
+    "Archaeology"
+   ],
+   "title": "The painted warrior who became a priestess",
+   "why": "People often treat tradition as something fixed. These pots suggest that a ritual can keep its shape while the people allowed to lead it change."
+  },
+  {
+   "body": [
+    {
+     "t": "p",
+     "x": "Immanuel Kant’s short book is called Perpetual Peace. He begins with a warning. If two states sign a treaty while secretly saving a reason to fight again, they haven’t made peace. They have only stopped for a while."
+    },
+    {
+     "t": "p",
+     "x": "Another of his rules concerns behaviour during war. States should avoid acts that would make trust impossible later, because someone will eventually have to believe the other side’s promise."
+    },
+    {
+     "t": "p",
+     "x": "Now look at Ukraine’s New Year truce. It is openly a pause, so it doesn’t pretend to be more. But the reasons for fighting remain, and strikes just before the deadline eat away at trust."
+    },
+    {
+     "t": "views",
+     "x": [
+      {
+       "says": "Settle the cause and protect trust, or the war will return.",
+       "who": "A follower of Kant"
+      },
+      {
+       "says": "Trust often comes last. Start with prisoners and quiet days, then build.",
+       "who": "A practical negotiator"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Applying Kant to this war is our comparison, not his."
+    }
+   ],
+   "cat": "philosophy",
+   "day": "2026-12-31",
+   "full": [
+    "Kant wrote in a Europe shaken by the French Revolution. In 1795 Prussia, his own country, made a separate peace with France. Treaties were common in his century, and so were new wars between the same powers. He wanted to know why the papers kept failing.",
+    "He opened with a dark joke. The title, he said, came from an innkeeper’s sign that showed a graveyard. The dead have perpetual peace already. His question was whether the living could have it too.",
+    "His answer had two layers. First came things to stop doing, such as making treaties with hidden reservations, swallowing up other states or interfering in them by force. Then came things to build. He wanted governments that answer to their citizens, a federation of free states, and a basic right for strangers to be received without hostility.",
+    "His reason for putting citizens in charge was simple. People who must fight and pay for a war will think harder before agreeing to one than a ruler who loses nothing.",
+    "Later thinkers borrowed a great deal from him. His ideas are often mentioned in histories of the League of Nations and the United Nations. Many political scientists also point out that established democracies have rarely fought one another, although they argue about the reason.",
+    "Critics call him too hopeful. Realists answer that states fear each other because nobody stands above them to enforce a promise. A treaty then lasts only while it suits the strong. Kant knew that human beings could be selfish. He thought good rules could make even selfish people behave.",
+    "There is also a gap in using him here. Kant wrote about states in general, and a real war has an invaded country and an invading one. A rule that treats both the same may miss that.",
+    "His test still helps a reader. When the next deal is announced, look past the handshake. Ask what each side still wants, who will check the promises, and what happens on the day that someone breaks one."
+   ],
+   "hook": "In 1795, a philosopher who hardly ever left his home city wrote a plan to end all war. Its first rule fits today’s news.",
+   "id": "connect-kant-truce",
+   "kind": "connection",
+   "label": "Connection",
+   "links": [
+    "ukraine-new-year-truce",
+    "theory-mandala"
+   ],
+   "n": 6,
+   "read": "background",
+   "remember": [
+    "A truce stops the shooting. Peace deals with the cause.",
+    "How a war is fought shapes how it can end.",
+    "Small truces can still save lives."
+   ],
+   "short": "Truce or peace?",
+   "sources": [
+    {
+     "author": "",
+     "date": "2026-12-30",
+     "pub": "Al Jazeera",
+     "title": "New Ukraine peace talks possible in January, Kremlin says",
+     "url": "https://aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    },
+    {
+     "author": "Immanuel Kant",
+     "date": "",
+     "pub": "Wikipedia",
+     "title": "Perpetual Peace: A Philosophical Sketch (1795)",
+     "url": "https://en.wikipedia.org/wiki/Perpetual_Peace:_A_Philosophical_Sketch"
+    }
+   ],
+   "tags": [
+    "Immanuel Kant",
+    "Peace",
+    "Ukraine"
+   ],
+   "title": "Kant’s test for telling peace from a pause",
+   "why": "The word peace gets used for very different things. Kant offers a useful question for any deal: has the reason to fight gone, or is it only waiting?"
   }
  ],
  "books": [
