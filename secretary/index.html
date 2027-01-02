@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Secretary</title>
+<meta name="claude:search" content="A private personal CRM and network intelligence app for one person, laid out for iPhone with five tabs: Home, People, Inbox, Network and Assistant. You import contacts and chats, keep profiles and reminders, score connections with evidence, see an orbit map of your network, and ask Claude who can help. Apple iOS look: light grouped cards, a floating glass tab bar and page sheets, with an optional dark theme. Also a relationship manager or contact book.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="icon-180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.anthropic.com https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Secretary"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><meta name="theme-color" content="#f2f2f7"><meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="demo" class="demo" hidden>Demonstration. Every person here is fictional. <button data-a="demoOff">Leave</button></div>
+<div id="nav" aria-hidden="true"></div>
+<main id="main"><p class="boot">Opening your network…</p></main>
+<nav id="tabs" aria-label="Main"></nav>
+<div id="sheets"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" multiple hidden>
+<input type="file" id="photo" accept="image/*" hidden>
+<script src="platform.js"></script>
+<script src="core.js"></script>
+<script src="demo.js"></script>
+<script src="store.js"></script>
+<script src="ai.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
