@@ -338,12 +338,26 @@ async function zipEntries(blob) {
 /* ---------- calendar ---------- */
 function makeICS(people) {
   const esc = s => String(s).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n'), out = [];
-  const ev = (id, day, sum, rule, desc) => { const d = day.replace(/-/g, ''), e = addDays(day, 1).replace(/-/g, ''); out.push('BEGIN:VEVENT', `UID:${id}@circle`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, '')}`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${e}`, `SUMMARY:${esc(sum)}`, ...(desc ? [`DESCRIPTION:${esc(desc)}`] : []), ...(rule ? ['RRULE:FREQ=YEARLY'] : []), 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc(sum)}`, 'TRIGGER:PT9H', 'END:VALARM', 'END:VEVENT'); };
+  const ev = (id, day, sum, rule, desc, quiet) => { const d = day.replace(/-/g, ''), e = addDays(day, 1).replace(/-/g, ''); out.push('BEGIN:VEVENT', `UID:${id}@circle`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, '')}`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${e}`, `SUMMARY:${esc(sum)}`, ...(desc ? [`DESCRIPTION:${esc(desc)}`] : []), ...(rule ? ['RRULE:FREQ=YEARLY'] : []), ...(quiet ? ['TRANSP:TRANSPARENT'] : ['BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc(sum)}`, 'TRIGGER:PT9H', 'END:VALARM']), 'END:VEVENT'); };
   for (const p of people) {
     p.dates.forEach((d, i) => { const n = nextAnnual(d.d); if (n) ev(p.id + 'd' + i, n, `${p.name}: ${d.l}`, true); });
     for (const f of p.fu) if (!f.done && f.due) ev(p.id + f.id, f.due < today() ? today() : f.due, `${p.name}: ${f.t}`);
+    const lm = lastOf(p, ['met']); if (lm) ev(p.id + 'm', lm, `Last met ${p.name}`, false, (p.log.find(l => l.k === 'met' && l.d === lm) || {}).t, true);
     if (p.cad && !p.unmet) { const n = addDays(lastContact(p) || p.at, p.cad); ev(p.id + 'c', n < today() ? today() : n, `Catch up with ${p.name}`); }
   }
   return { n: out.filter(x => x === 'BEGIN:VEVENT').length, text: ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Secretary//EN', 'CALSCALE:GREGORIAN', ...out, 'END:VCALENDAR'].join('\r\n') };
+}
+function agenda(people) {            // everything dated, soonest first
+  const out = [], t = today();
+  for (const p of people) {
+    for (const d of p.dates) { const n = nextAnnual(d.d); if (n) out.push({ d: n, p, k: 'date', t: d.l }); }
+    for (const f of p.fu) if (!f.done && f.due) out.push({ d: f.due < t ? t : f.due, p, k: 'fu', t: f.t, late: f.due < t });
+    if (p.cad && !p.unmet) { const n = addDays(lastContact(p) || p.at, p.cad); out.push({ d: n < t ? t : n, p, k: 'cad', t: 'Catch up', late: n < t }); }
+  }
+  return out.sort((a, b) => a.d.localeCompare(b.d) || a.p.name.localeCompare(b.p.name));
+}
+function testICS(mins = 5) {
+  const z = d => d.toISOString().replace(/[-:]|\.\d+/g, ''), s = new Date(Math.ceil((Date.now() + mins * 6e4) / 6e4) * 6e4), e = new Date(+s + 9e5);
+  return { at: s, text: ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Secretary//EN', 'BEGIN:VEVENT', `UID:test${+s}@secretary`, `DTSTAMP:${z(new Date())}`, `DTSTART:${z(s)}`, `DTEND:${z(e)}`, 'SUMMARY:Secretary test alert', 'DESCRIPTION:If you saw this pop up\\, your reminders work. You can delete this event.', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Secretary test alert', 'TRIGGER:PT0S', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n') };
 }
 if (typeof module !== 'undefined') module.exports = { isAck, newPerson, mutual, lastContact, liKey, norm, uid, clip, LEVELS, relationship, score, capital, briefing, introPath, findSame, mergePeople, duplicates, parseCSV, peopleFromCSV, peopleFromVCF, parseWhatsApp, parseInstagram, parseLinkedInMessages, chatStats, mergeMessages, capMessages, zipEntries, makeICS, clusterOf, seniority, today, addDays, nextAnnual, iso, overdue, needsReply };
