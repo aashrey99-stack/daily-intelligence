@@ -17,6 +17,7 @@ const collection = c => { const q = () => { const d = [...docs.keys()].filter(k 
 
 const parse = t => { t = t.trim().replace(/^```(?:json)?\s*|\s*```$/g, ''); try { return JSON.parse(t); } catch { } const i = t.search(/[[{]/), j = Math.max(t.lastIndexOf('}'), t.lastIndexOf(']')); try { return JSON.parse(t.slice(i, j + 1)); } catch { throw { code: 'invalid_json' }; } };
 const post = async (url, headers, body, signal) => { let r; try { r = await fetch(url, { method: 'POST', signal, headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) }); } catch (e) { throw { code: signal?.aborted ? 'cancelled' : 'offline' }; } if (r.ok) return r.json(); throw { code: r.status === 429 ? 'rate_limited' : r.status === 401 || r.status === 403 ? 'bad_key' : r.status === 413 ? 'prompt_too_large' : 'request_failed', status: r.status }; };
+const isGroq = () => getKey().startsWith('gsk_');
 const isClaude = () => getKey().startsWith('sk-ant-');
 async function json(prompt, o = {}) {
   const key = getKey(); if (!key) throw { code: 'bad_key' };
@@ -24,13 +25,21 @@ async function json(prompt, o = {}) {
     const r = await post('https://api.anthropic.com/v1/messages', { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }, { model: o.modelTier === 'quick' ? 'claude-haiku-5-5' : 'claude-sonnet-5-6', max_tokens: 12000, messages: [{ role: 'user', content: prompt }], ...(o.webSearch ? { tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 8 }] } : {}) }, o.signal);
     if (r.stop_reason === 'refusal') throw { code: 'refused' }; const c = r.content || [], i = c.findLastIndex(x => x.type !== 'text' && x.type !== 'thinking'); return parse(c.slice(i + 1).filter(x => x.type === 'text').map(x => x.text).join(''));
   }
+  if (isGroq()) {                   // the free plan counts the prompt and the reply together against a small allowance per minute
+    if (new TextEncoder().encode(prompt).length > 19500) throw { code: 'prompt_too_large' };
+    let e1; for (const model of ['openai/gpt-oss-120b', 'openai/gpt-oss-20b']) try {
+      const r = await post('https://api.groq.com/openai/v1/chat/completions', { authorization: 'Bearer ' + key }, { model, messages: [{ role: 'user', content: prompt }], reasoning_effort: 'low', max_completion_tokens: 2300, response_format: { type: 'json_object' } }, o.signal);
+      return parse(r.choices?.[0]?.message?.content || '');
+    } catch (e) { e1 = e.status === 400 ? { code: 'invalid_json' } : e; if (e.code !== 'rate_limited' && !(e.status === 404 || e.status >= 500)) throw e1; }
+    throw e1;
+  }
   let err; for (const m of o.modelTier === 'quick' ? ['gemini-3.5-flash-lite'] : ['gemini-3.8-flash', 'gemini-3.5-flash-lite']) try {
     const r = await post(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { 'x-goog-api-key': key }, { contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }, o.signal);
     return parse((r.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join(''));
   } catch (e) { err = e.status === 400 ? { code: 'bad_key' } : e; if (e.code !== 'rate_limited' && !(e.status === 404 || e.status >= 500)) throw err; }
   throw err;
 }
-const sample = async p => ({ text: String(await json(p)) }); sample.json = json; sample.limits = async () => isClaude() ? { webSearch: { maxSearches: 8 } } : {};
+const sample = async p => ({ text: String(await json(p)) }); sample.json = json; sample.limits = async () => isClaude() ? { webSearch: { maxSearches: 8 } } : isGroq() ? { maxPromptBytes: 19500 } : {};
 
 const save = async ({ filename, data }) => {
   const type = filename.endsWith('.ics') ? 'text/calendar' : 'application/json', f = new File([data], filename, { type });
@@ -40,7 +49,7 @@ const save = async ({ filename, data }) => {
 self.claude = { use: async n => n === 'db' ? { doc, collection } : n === 'sample' ? (getKey() ? sample : null) : n === 'downloads' ? { save } : null };
 self.CIRCLE = {
   installed: navigator.standalone === true || matchMedia('(display-mode: standalone)').matches,
-  phone: /iPhone|iPad/.test(navigator.userAgent), kind: () => !getKey() ? '' : isClaude() ? 'Claude' : 'Gemini',
+  phone: /iPhone|iPad/.test(navigator.userAgent), kind: () => !getKey() ? '' : isClaude() ? 'Claude' : isGroq() ? 'Groq' : 'Gemini',
   setKey: k => { try { k ? localStorage.setItem(KEY, k) : localStorage.removeItem(KEY); return true; } catch { return false; } } };
 navigator.storage?.persist?.().catch(() => { });
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => { });
