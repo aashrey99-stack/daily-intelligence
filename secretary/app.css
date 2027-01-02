@@ -115,4 +115,4 @@ dl{padding:0 16px}dl div{padding:9px 0 10px;border-bottom:.5px solid var(--line)
 svg.trend{width:100%;height:90px;display:block;overflow:visible}
 .still>header,.still>section{animation:none!important}.still{animation:none!important}
 .row+.note,.row+.bar,.row+.card{margin-top:14px}.read .m,.pick .m,.card .m{margin-inline:0}.caps button{align-content:start}
-.brand{display:flex;gap:12px;align-items:center}.brand img{border-radius:13px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}@media(max-width:400px){.brand h1{font-size:28px}.brand img{width:48px;height:48px}.brand small{white-space:nowrap}}
+.brand{display:flex;gap:12px;align-items:center}.brand img{border-radius:13px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}.brand small{white-space:nowrap}@media(max-width:430px){.brand{gap:9px}.brand h1{font-size:25px}.brand img{width:44px;height:44px}.brand small{font-size:13px}.top:has(.brand){gap:6px;align-items:center}.top:has(.brand) .acts{gap:6px}.top:has(.brand) .icb{width:42px;height:42px}}@media(max-width:359px){.brand img{display:none}.brand h1{font-size:22px}.top:has(.brand){margin-inline:0}}

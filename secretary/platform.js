@@ -52,5 +52,10 @@ self.CIRCLE = {
   phone: /iPhone|iPad/.test(navigator.userAgent), kind: () => !getKey() ? '' : isClaude() ? 'Claude' : isGroq() ? 'Groq' : 'Gemini',
   setKey: k => { try { k ? localStorage.setItem(KEY, k) : localStorage.removeItem(KEY); return true; } catch { return false; } } };
 navigator.storage?.persist?.().catch(() => { });
-if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => { });
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  const had = navigator.serviceWorker.controller; let once = false;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => { }); })).catch(() => { });
+  // a new version has arrived: show it at once, unless something is open that a reload would close
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!had || once) return; once = true; const go = () => document.querySelector('.sheet') || /INPUT|TEXTAREA/.test(document.activeElement?.tagName || '') ? setTimeout(go, 2000) : location.reload(); go(); });
+}
 }
